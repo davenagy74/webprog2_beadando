@@ -1,0 +1,23 @@
+[x] 1. Projekt előkészítése
+    [x] Mappa létrehozása, npm inicializálás (npm init -y)
+    [x] Szükséges csomagok telepítése (express, pug)
+[ ] 2. Adatbázis (JSON) létrehozása
+    [ ] Fiktív építőipari adatok generálása (id, név, helyszín, büdzsé, határidő, státusz)
+    [ ] data.json fájl létrehozása és feltöltése
+[ ] 3. Backend alapok (Node.js + Express)
+    [ ] server.js létrehozása, port beállítása
+    [ ] JSON fájl írását/olvasását végző segédfüggvények megírása
+    [ ] PUG sablonmotor és statikus mappák beállítása
+[ ] 4. Frontend alapok (PUG + Bootstrap 5 Dark Mode)
+    [ ] layout.pug elkészítése (Bootstrap CDN, Dark mode aktiválása)
+    [ ] Navigációs sáv (Navbar) kialakítása
+[ ] 5. Főoldal (Dashboard) kialakítása - Monday.com stílus
+    [ ] index.pug elkészítése
+    [ ] Kártyás vagy táblázatos elrendezés a projekteknek
+    [ ] Színes státuszjelző "badge"-ek (pl. zöld=kész, sárga=folyamatban, piros=csúszás)
+[ ] 6. CRUD funkciók (Új projekt és Törlés)
+    [ ] Új projekt hozzáadása űrlap (GET és POST útvonalak)
+    [ ] Projekt törlése funkció megírása
+[ ] 7. Finomhangolás
+    [ ] Minimális mozgások (CSS hover effektek, finom átmenetek)
+    [ ] Tesztelés és hibajavítás

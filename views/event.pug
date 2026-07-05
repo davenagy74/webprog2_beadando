@@ -1,0 +1,44 @@
+extends layout
+
+block content
+  .row.justify-content-center
+    //- Szélesebb oszlop (col-lg-8) hogy minden szépen kiférjen
+    .col-lg-8
+      .card.glass-card-static.p-4.rounded-4.mt-4
+        .d-flex.justify-content-between.align-items-center.mb-4.border-bottom.border-secondary.pb-3
+          h4.fw-bold.m-0 📝 "#{event.title}" szerkesztése
+          a.btn.btn-outline-light(href="/") ✕ Bezárás
+        
+        form(action=`/event/edit/${event.id}` method="POST")
+          .row 
+            .col-md-6
+              .mb-3
+                label.form-label.text-secondary Esemény neve
+                input.form-control.bg-transparent.text-light.border-secondary(type="text" name="title" value=event.title required)
+              .mb-3
+                label.form-label.text-secondary Dátum
+                input.form-control.bg-transparent.text-light.border-secondary(type="date" name="date" value=event.date required)
+              .mb-3
+                label.form-label.text-secondary Színkód
+                select.form-select.bg-transparent.text-light.border-secondary(name="color")
+                  option(value="bg-primary" selected=event.color === 'bg-primary') 🔵 Kék (Általános)
+                  option(value="bg-success" selected=event.color === 'bg-success') 🟢 Zöld (Találkozó)
+                  option(value="bg-warning text-dark" selected=event.color === 'bg-warning text-dark') 🟡 Sárga (Figyelmeztetés)
+                  option(value="bg-info text-dark" selected=event.color === 'bg-info text-dark') 🩵 Világoskék (Pénzügy)
+            
+            .col-md-6
+              .mb-3
+                label.form-label.text-secondary Fő felelős
+                select.form-select.bg-transparent.text-light.border-secondary(name="assignee")
+                  option(value="") Nincs kijelölve
+                  each u in allUsers
+                    option(value=u.name selected=event.assignee === u.name) #{u.name} (#{u.title})
+              .mb-3
+                label.form-label.text-secondary Résztvevők (szöveges felsorolás)
+                textarea.form-control.bg-transparent.text-light.border-secondary(name="participants" rows="4")= event.participants || ''
+                
+          .d-flex.justify-content-between.mt-4.pt-3.border-top.border-secondary
+            button.btn.btn-outline-success.px-4.py-2(type="submit") 💾 Frissítés mentése
+            
+        form.mt-3.text-end(action=`/event/delete/${event.id}` method="POST")
+          button.btn.btn-sm.btn-danger(type="submit" onclick="return confirm('Biztosan törlöd az eseményt?');") 🗑️ Esemény Végleges Törlése

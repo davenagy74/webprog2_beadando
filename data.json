@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "name": "Kossuth utcai Társasház",
+    "location": "Debrecen",
+    "budget": 150000000,
+    "deadline": "2026-08-15",
+    "status": "Folyamatban",
+    "tasks": [
+      {
+        "id": "1774899430061",
+        "name": "Alvállakozó keresés",
+        "assignee": "Kiss Csilla",
+        "status": "Folyamatban"
+      }
+    ],
+    "comments": [
+      {
+        "id": "1774899455446",
+        "author": "Adminisztrátor",
+        "text": "Vegyél fel engem is Pityu",
+        "date": "2026. 03. 30. 21:37"
+      }
+    ],
+    "expenses": [
+      {
+        "name": "Tégla és cement beszerzés",
+        "amount": 25000000
+      },
+      {
+        "name": "Alapozási munkadíjak",
+        "amount": 12000000
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Ipari Csarnok felújítás",
+    "location": "Hajdúszoboszló",
+    "budget": 85000000,
+    "deadline": "2026-11-20",
+    "status": "Tervezés alatt",
+    "tasks": [],
+    "comments": [],
+    "expenses": [
+      {
+        "name": "Acélszerkezet gyártása",
+        "amount": 35000000
+      },
+      {
+        "name": "Tervezői díj",
+        "amount": 4500000
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Városi Uszoda Karbantartás",
+    "location": "Nyíregyháza",
+    "budget": 24000000,
+    "deadline": "2026-05-10",
+    "status": "Késésben",
+    "tasks": [],
+    "comments": [],
+    "expenses": [
+      {
+        "name": "Gépészeti alkatrészek",
+        "amount": 8000000
+      },
+      {
+        "name": "Vízgépészeti munkadíj",
+        "amount": 5500000
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Kórházi Szárny Felújítása",
+    "location": "Debrecen",
+    "budget": 320000000,
+    "deadline": "2025-09-30",
+    "status": "Kész",
+    "tasks": [],
+    "comments": [],
+    "expenses": [
+      {
+        "name": "Burkolóanyagok",
+        "amount": 45000000
+      },
+      {
+        "name": "Villanyszerelés",
+        "amount": 22000000
+      },
+      {
+        "name": "Fővállalkozói díj",
+        "amount": 85000000
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Általános Iskola tetőcsere",
+    "location": "Hajdúböszörmény",
+    "budget": 45000000,
+    "deadline": "2025-07-15",
+    "status": "Kész",
+    "tasks": [],
+    "comments": [],
+    "expenses": [
+      {
+        "name": "Tetőcserép",
+        "amount": 12000000
+      },
+      {
+        "name": "Szigetelés",
+        "amount": 8500000
+      },
+      {
+        "name": "Állványozás",
+        "amount": 3000000
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Új raktárbázis építése",
+    "location": "Miskolc",
+    "budget": 180000000,
+    "deadline": "2025-11-10",
+    "status": "Kész",
+    "tasks": [],
+    "comments": [],
+    "expenses": [
+      {
+        "name": "Tereprendezés",
+        "amount": 15000000
+      },
+      {
+        "name": "Vasbeton szerkezet",
+        "amount": 75000000
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Önkormányzati parkoló",
+    "location": "Szolnok",
+    "budget": 18000000,
+    "deadline": "2024-06-20",
+    "status": "Kész",
+    "tasks": [],
+    "comments": [],
+    "expenses": [
+      {
+        "name": "Térkő beszerzés",
+        "amount": 7500000
+      },
+      {
+        "name": "Munkagép bérlés",
+        "amount": 2500000
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Bevásárlóközpont Bővítés",
+    "location": "Debrecen",
+    "budget": 450000000,
+    "deadline": "2024-10-30",
+    "status": "Kész",
+    "tasks": [],
+    "comments": [],
+    "expenses": [
+      {
+        "name": "Gépészet",
+        "amount": 120000000
+      },
+      {
+        "name": "Belsőépítészet",
+        "amount": 85000000
+      }
+    ]
+  }
+]

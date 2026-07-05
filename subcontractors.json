@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Tető-Mester Kft.",
+    "specialty": "Ács / Tetőfedő",
+    "contact": "+36 30 123 4567"
+  },
+  {
+    "id": "2",
+    "name": "Mélyásó Profik Bt.",
+    "specialty": "Földmunkás",
+    "contact": "melyaso@profik.hu"
+  },
+  {
+    "id": "3",
+    "name": "Tökéletes Csempe Kft.",
+    "specialty": "Burkoló",
+    "contact": "Kovács Péter (+36 70 987 6543)"
+  },
+  {
+    "id": "4",
+    "name": "Nagy Darus Szolgáltató",
+    "specialty": "Darus",
+    "contact": "+36 20 555 1122"
+  }
+]

@@ -1,0 +1,109 @@
+--- ÉPÍTŐIPARI PROJEKTMENEDZSMENT RENDSZER - DOKUMENTÁCIÓ (1. RÉSZ) ---
+
+1. Projekt előkészítése és csomagok (Package.json)
+A Node.js környezet inicializálásával és a package.json fájl létrehozásával alapoztam meg a projektet. 
+Ide telepítettem az Express keretrendszert, ami a webes kéréseket kezeli, és a PUG sablonmotort a HTML felületek 
+dinamikus generálásához. Szintén ide került a biztonságért felelős bcryptjs és az express-session csomag. 
+A fejlesztés gyorsítására a nodemon-t használom, ami kódmódosításkor automatikusan újraindítja a szerveremet. 
+Ezzel a stabil alappal minden eszközöm megvan a háttérrendszer megépítéséhez.
+
+2. Adatbázisok kialakítása (JSON fájlok)
+Mivel a feladat egy fájl-alapú adatbázist kért, a relációs SQL helyett az adatokat egyszerű JSON fájlokban tárolom. 
+A users.json fájl felel a regisztrált felhasználók (mint az admin vagy a mérnökök) adatainak és titkosított jelszavainak 
+tárolásáért. A data.json fájlba fognak kerülni a konkrét építőipari projektek részletei, mint a költségvetés, 
+a helyszín és a határidők. A szerverem a Node.js beépített "fs" (File System) modulja segítségével olvassa be és írja felül
+ ezeket a fájlokat. Ez a megoldás tökéletesen biztosítja a frontend és az adatok közötti kommunikációt.
+
+3. A szerver motorja (server.js - Alapok és Biztonság)
+A server.js a teljes alkalmazásom agya, itt fut az Express szerver és itt dől el minden kérés sorsa. 
+Első lépésként beállítottam a PUG sablonmotort és az űrlapokról érkező adatok olvasását. Beépítettem egy automatikus
+ inicializálót is, ami szerverinduláskor létrehoz egy alapértelmezett "admin" felhasználót, ha még nem létezne ilyen fiók. 
+ A biztonságért az express-session felel, amit úgy állítottam be, hogy szerveroldalon megjegyezze a belépett felhasználókat,
+  a requireLogin "őr" függvényem (middleware) pedig gondoskodik róla, hogy a védett tartalmakat csak azonosítás után lehessen
+   elérni.
+
+4. Útválasztás és végpontok (Routing)
+Az útválasztás (routing) határozza meg, hogy mi történjen, ha a felhasználó egy adott webcímet gépel a böngészőbe. 
+Létrehoztam a GET végpontokat a bejelentkező (/login) és a regisztrációs (/register) oldalak megjelenítéséhez. 
+A POST végpontok felelnek az űrlapokról beérkező adatok feldolgozásáért, a jelszavak bcrypt-tel történő ellenőrzéséért vagy 
+az új felhasználók biztonságos mentéséért. A /logout útvonalam a session megsemmisítésével lépteti ki a felhasználót a 
+rendszerből. A főoldal (/) végpontja felel majd a projektlista betöltéséért, de ezt egyelőre a requireLogin middleware védi 
+az illetéktelenektől.
+
+5. Felület és dizájn (PUG nézetek)
+A frontend elkészítéséhez a PUG sablonmotort választottam, ami egy nagyon letisztult, tagek nélküli, behúzásokon alapuló HTML 
+generátor. Az elkészült login.pug és register.pug fájljaim a Bootstrap 5 keretrendszer beépített sötét módjára (Dark Mode) 
+épülnek, hogy modern, ipari dizájnt nyújtsanak. Ezek az űrlapok bekérik a felhasználóktól a szükséges adatokat (teljes név, 
+titulus, jelszó), majd POST kéréssel elküldik azokat a szerverem felé. A beléptetési hibaüzeneteket (pl. hibás jelszó vagy 
+foglalt felhasználónév) szintén ezek a PUG fájlok jelenítik meg dinamikusan.
+
+6. A Mestersablon (layout.pug) kialakítása
+Ahhoz, hogy a weboldalam kódja tiszta és karbantartható maradjon, a PUG sablonmotor "extends" funkcióját használom. 
+Létrehoztam egy layout.pug fájlt, amely a weboldal "csontvázát" adja. Ebben a fájlban importálom a Bootstrap 5 keretrendszert, 
+és itt definiáltam az egyedi CSS szabályokat is (például a sötét téma színeit, a Monday.com stílusú zöld gombok dizájnját, 
+és a táblázat sorainak finom lebegő/hover effektjeit). Szintén ebbe a mestersablonba került a felső navigációs sáv (Navbar), 
+amely dinamikusan, a szervertől kapott session adatok alapján írja ki a bejelentkezett felhasználó nevét és beosztását, 
+illetve innen érhető el a biztonságos kijelentkezés gomb is. A további oldalak tartalma egy "block content" nevű blokkba 
+töltődik be.
+
+7. Vezérlőpult és Adatmegjelenítés (index.pug)
+A főoldalom (index.pug) a layout.pug-ból örökli az alapvető kinézetet. Ennek az oldalnak a feladata, hogy a server.js 
+által a data.json fájlból beolvasott építőipari projekteket megjelenítse. A dizájnhoz egy modern, sötét tónusú, keretbe 
+foglalt táblázatot választottam. A PUG "each...in" ciklusát használva iterálok végig a szervertől kapott projekt tömbön. 
+Nagy hangsúlyt fektettem a vizuális átláthatóságra: a költségvetés adatokat automatikusan magyar valutafomátumra alakítom 
+(toLocaleString), az építkezések aktuális állapotát (Kész, Folyamatban, Késésben) pedig PUG if/else feltételek segítségével, 
+Bootstrap "badge" (színes címke) komponensekkel emelem ki zöld, sárga vagy piros színnel. Itt kaptak helyet a későbbi 
+interakcióhoz szükséges "Új Projekt" és "Törlés" gombok is.
+
+8. Új projekt felvitele és adatkezelés (CREATE funkció)
+A rendszerem elengedhetetlen része, hogy az adminisztrátorok vagy mérnökök új építkezéseket tudjanak rögzíteni. 
+Ehhez létrehoztam egy add.pug nevű nézetet, amely egy reszponzív, letisztult Bootstrap űrlapot (form) tartalmaz. 
+Amikor a felhasználó kitölti az adatokat és rákattint a mentés gombra, a frontend egy POST kérést küld a /add végpontra. 
+A backend (server.js) ekkor elfogja az adatokat (req.body), és a Node.js beépített Date.now() függvényével generálok hozzá 
+egy teljesen egyedi azonosítót (ID-t). Ezt az új objektumot hozzáfűzöm a memóriába beolvasott projektek tömbjéhez, majd a 
+frissített listát azonnal kiírom a data.json fájlba. Végül a rendszert visszairányítom (redirect) a főoldalra, ahol a frissen 
+felvitt projekt azonnal meg is jelenik.
+
+9. Projektek eltávolítása (DELETE funkció)
+Az adatbázis karbantartásához elengedhetetlen a törlés funkció megírása. 
+Az index.pug táblázatában minden sor végén elhelyeztem egy "Törlés" gombot, amit egy rejtett formba ágyaztam. 
+Ez a gomb a /delete/:id POST végpontot hívja meg. A backendemen kinyerem az URL-ből a paraméterként átadott azonosítót 
+(req.params.id), beolvasom a data.json tartalmát, majd a JavaScript beépített filter() metódusát használom. Ez a módszer 
+kiszűri és eltávolítja a tömbből azt a projektet, amelynek az ID-ja megegyezik a paraméterben kapottal. 
+Az így megtisztított adatbázist felülírom a fájlrendszerben, a felhasználó pedig észrevétlenül visszakerül 
+a már frissített főoldalra.
+
+10. Részletes projekt nézet (Project Dashboard)
+Hogy a szoftver egy teljes értékű menedzsment eszközzé váljon, bevezettem egy részletező oldalt (project.pug). 
+A főoldali listából a "Megnyitás" gombra kattintva a rendszer a /project/:id végpontra irányít. Itt a backend beolvassa 
+a kiválasztott projekt adatait a data.json-ből, valamint párhuzamosan beolvassa a users.json-ből a rendszerben regisztrált 
+összes felhasználót is. Ezeket az adatokat átadom a PUG sablonnak, amely egy modern, kétoszlopos elrendezésben jeleníti 
+meg a részleteket. Ezen az oldalon a felhasználók egy helyen láthatják a projekt határidejét, költségvetését, a kiadott 
+részfeladatokat és a belső kommunikációt.
+
+11. Feladatok és Felelősök kezelése
+A projektlapon a bal oldali oszlop a részfeladatok (munkák) kiosztásáért felel. Az itt található űrlap segítségével a 
+vezetők új feladatokat (pl. "Alapozás", "Villanyszerelés") vihetnek fel. A profi működés érdekében a "Felelős" mező egy 
+legördülő lista (select), amit a Node.js dinamikusan tölt fel a regisztrált munkatársak neveivel (allUsers tömb). 
+Beküldéskor a rendszer a /project/:id/task POST végpontot hívja meg. A backend megkeresi az adott projektet a JSON-ben, 
+és a memóriában lévő "tasks" tömbjébe belepusholja az új feladatot az egyedi azonosítóval és a kiválasztott felelőssel, 
+majd felülírja az adatbázist.
+
+12. Beépített kommunikáció (Komment rendszer)
+Az oldal jobb oldali oszlopában egy belső üzenőfalat alakítottam ki a gyors projekt-kommunikációhoz. 
+Az űrlap egy POST kérést küld a /project/:id/comment végpontra. A biztonságos és hiteles adatkezelés 
+érdekében az űrlapon nem kell megadni a nevet: a Node.js automatikusan a session-ből (req.session.name) olvassa ki, 
+hogy éppen ki van bejelentkezve, és őt jelöli meg szerzőként. A JavaScript beépített Date objektumával generálok 
+hozzá egy magyar formátumú, másodpercre pontos időbélyeget. Ezeket az adatokat a projekt "comments" tömbjébe mentem. 
+A felületen a kommentek egy stílusos, görgethető dobozban jelennek meg, egyértelműen elkülönítve a szerzőt, az időpontot 
+és az üzenet tartalmát.
+
+13. Kódoptimalizálás és Aszinkron Refaktorálás (Clean Code)
+A fejlesztés utolsó fázisában a kódminőség (Clean Code elvek) javítására és a szerver teljesítményének 
+optimalizálására fókuszáltam. A korábbi, blokkoló fájlműveleteket (fs.readFileSync, fs.writeFileSync) 
+lecseréltem az "fs.promises" modul aszinkron funkcióira. A DRY (Don't Repeat Yourself) alapelv érvényesítése 
+érdekében létrehoztam két univerzális aszinkron segédfüggvényt (readData és writeData), amelyek egységesen és 
+hibatűrő módon (try-catch blokkal) kezelik a JSON fájlok írását és olvasását. Az összes Express útvonalat (routing)
+ átírtam modern, "async/await" szintaxisra. Ezzel elértem, hogy a backendem többé nem áll meg a fájlműveletek idejére, 
+ jelentősen csökkent a kódbázis mérete, és a rendszer felkészült a párhuzamos felhasználói kérések gyors és biztonságos 
+ kiszolgálására.

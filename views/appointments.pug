@@ -1,0 +1,108 @@
+extends layout
+
+block content
+  .d-flex.justify-content-between.align-items-center.mb-4
+    h3.fw-bold 🕒 Időpontfoglaló és Megbeszélések
+
+  .row
+    //- BAL OLDAL: Foglalás Űrlap
+    .col-lg-7.mb-4
+      .card.glass-card-static.p-4.rounded-4.h-100
+        h5.fw-bold.mb-4 🤝 Új Megbeszélés Szervezése
+        
+        form(action="/appointments/add" method="POST")
+          .mb-3
+            label.form-label.text-secondary Tárgy / Megbeszélés neve
+            input.form-control.bg-transparent.text-light.border-secondary(type="text" name="title" required placeholder="pl. Tervegyeztetés a Kossuth utcai projekthez")
+            
+          .row.mb-3
+            .col-md-6
+              label.form-label.text-secondary Dátum
+              input#meetDate.form-control.bg-transparent.text-light.border-secondary(type="date" name="date" required)
+            .col-md-3
+              label.form-label.text-secondary Kezdés
+              input.form-control.bg-transparent.text-light.border-secondary(type="time" name="startTime" required)
+            .col-md-3
+              label.form-label.text-secondary Befejezés
+              input.form-control.bg-transparent.text-light.border-secondary(type="time" name="endTime" required)
+
+          .mb-3
+            label.form-label.text-secondary Belső Kollégák (Meghívók küldése nekik)
+            small.d-block.text-secondary.mb-2 💡 Több személyt a Ctrl (Windows) vagy Cmd (Mac) gomb nyomvatartásával jelölhetsz ki.
+            select#meetParticipants.form-select.bg-transparent.text-light.border-secondary(name="participants" multiple style="height: 120px;")
+              each u in users
+                option(value=u.name) #{u.name} (#{u.title})
+
+          .mb-4
+            label.form-label.text-secondary Alvállalkozók / Külsős partnerek
+            input.form-control.bg-transparent.text-light.border-secondary(type="text" name="externalContacts" placeholder="Ide írd be a nevüket vesszővel elválasztva (pl. Kovács Kft, Tóth Géza)")
+
+          button.btn.btn-outline-success.w-100.py-2.fw-bold(type="submit") 📩 Időpont lefoglalása és Meghívók küldése
+
+    //- JOBB OLDAL: Szabad Kapacitás Térkép (Mini Naptár)
+    .col-lg-5.mb-4
+      .card.glass-card-static.p-4.rounded-4.h-100
+        h5.fw-bold.mb-3 🔎 Kapacitás és Ütközések Keresése
+        p.text-secondary Válaszd ki a dátumot és a kollégákat a bal oldalon, majd ellenőrizd, hogy szabadok-e az adott napon!
+        
+        button.btn.btn-outline-info.w-100.mb-4(type="button" onclick="checkAvailability()") 
+          i.bi.bi-search.me-2
+          | Ráérnek a kiválasztott személyek?
+
+        //- Ide rajzolja ki a JavaScript az eredményt
+        #availabilityResults.mt-3
+          .alert.bg-transparent.border.border-secondary.text-secondary.text-center
+            i.bi.bi-calendar-x.fs-1.d-block.mb-2
+            | Még nem indítottál keresést.
+
+  //- JavaScript a szabad sávok lekérdezéséhez
+  script.
+    async function checkAvailability() {
+      const date = document.getElementById('meetDate').value;
+      const select = document.getElementById('meetParticipants');
+      const participants = Array.from(select.selectedOptions).map(opt => opt.value);
+
+      if (!date) {
+        alert('Kérlek, először válassz egy dátumot a bal oldali űrlapon!');
+        return;
+      }
+      if (participants.length === 0) {
+        alert('Válassz ki legalább egy kollégát a kereséshez!');
+        return;
+      }
+
+      // Kérés küldése a szerverünk API-jának
+      const res = await fetch('/api/free-slots', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ date, participants })
+      });
+      const data = await res.json();
+
+      const resultsDiv = document.getElementById('availabilityResults');
+      resultsDiv.innerHTML = `<h6 class="text-light mb-3 border-bottom border-secondary pb-2">📅 ${date} napi elfoglaltságok:</h6>`;
+
+      if (data.bookedSlots.length === 0) {
+        resultsDiv.innerHTML += `
+          <div class="alert bg-success text-light bg-opacity-25 border border-success">
+            <i class="bi bi-check-circle-fill me-2"></i> <strong>Szuper hír!</strong><br>
+            A kiválasztott személyeknek nincs beírva semmilyen programja erre a napra. Szabadon választhattok időpontot!
+          </div>`;
+      } else {
+        resultsDiv.innerHTML += `
+          <div class="alert bg-warning text-dark bg-opacity-75 border border-warning mb-3">
+            <i class="bi bi-exclamation-triangle-fill me-2"></i> <strong>Figyelem!</strong> A kiválasztott személyeknek az alábbi időpontokban már van megbeszélésük vagy programjuk:
+          </div>`;
+          
+        data.bookedSlots.forEach(slot => {
+          resultsDiv.innerHTML += `
+            <div class="d-flex align-items-center mb-2 p-2 rounded" style="background: rgba(255, 193, 7, 0.15); border-left: 4px solid #ffc107;">
+              <span class="badge bg-warning text-dark me-3" style="min-width: 100px;">${slot.start} ${slot.end ? '- ' + slot.end : ''}</span>
+              <span class="text-light">${slot.title}</span>
+            </div>
+          `;
+        });
+        
+        resultsDiv.innerHTML += `<div class="text-secondary mt-3 small"><i class="bi bi-info-circle me-1"></i> <strong>Javaslat:</strong> Keresd meg a fenti idősávok közötti szabad lyukakat a megbeszéléshez!</div>`;
+      }
+    }

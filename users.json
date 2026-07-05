@@ -1,0 +1,241 @@
+[
+  {
+    "id": "1774782975222",
+    "username": "admin",
+    "name": "Adminisztrátor",
+    "title": "Rendszergazda",
+    "passwordHash": "$2b$10$ddgQLVQqSQbZQehc/LsJDu/AmBfJzKhxxcC9/Jsd0pCtMxQBtBdBe",
+    "readNotifications": [
+      "event_17749826029509z946",
+      "back",
+      "event_1774885560352",
+      "event_17749826029517gznj",
+      "event_1774982602949xp2ap",
+      "event_1774982602950zkgps"
+    ]
+  },
+  {
+    "id": "1774809667569",
+    "username": "nagyistvan01",
+    "name": "Nagy István",
+    "title": "Projektvezető",
+    "passwordHash": "$2b$10$uvd9LFFliPmHRL4nP2KQru9GAvIKWQA5P8TCaiHv7r6zOKQN.VCYG"
+  },
+  {
+    "id": "1774813933552",
+    "username": "kisscsilla1",
+    "name": "Kiss Csilla",
+    "title": "Alvállalkozó",
+    "passwordHash": "$2b$10$jE3omQY5vYEkzgLCatnejuNGfl.ViGUcWHy6oW5bf0xOAaU32yc4y"
+  },
+  {
+    "id": "17749822266485g58c",
+    "username": "kovacs.janos",
+    "name": "Kovács János",
+    "title": "Projektmenedzser",
+    "passwordHash": "$2b$10$kRacaadIW7bjCC4MVGgyguSARJO4kuGLNqgol2XzvGzd9fyi0R2qG"
+  },
+  {
+    "id": "1774982226749w9iow",
+    "username": "szabo.anna",
+    "name": "Szabó Anna",
+    "title": "Építészmérnök",
+    "passwordHash": "$2b$10$MQ.QFyKD9fOnLYr4iWL.6O2xX1NFOWZNWs0uXCX6pS3fuX/HwVtSC"
+  },
+  {
+    "id": "1774982226869lizxw",
+    "username": "toth.gabor",
+    "name": "Tóth Gábor",
+    "title": "Művezető",
+    "passwordHash": "$2b$10$tKz41GwQ0xfJQJ.vKY8BfejyfYZ2UoWgs3rzem8EcovuSnGAwDUne"
+  },
+  {
+    "id": "1774982227070q72ig",
+    "username": "varga.peter",
+    "name": "Varga Péter",
+    "title": "Építésvezető",
+    "passwordHash": "$2b$10$YA//xcCMHHlFX.KuTM0I0.mFK4HN0uNG8RUsEgZdhJg7nWOuUMVpi"
+  },
+  {
+    "id": "1774982227174m740f",
+    "username": "farkas.eva",
+    "name": "Farkas Éva",
+    "title": "Pénzügyi asszisztens",
+    "passwordHash": "$2b$10$ghAky4GDBEqJ/2DeTCH1CuzMhPmq/1RCCsVEQQAQPdjok36cvx4u6"
+  },
+  {
+    "id": "1774982227281aogw9",
+    "username": "kiss.laszlo",
+    "name": "Kiss László",
+    "title": "Raktárvezető",
+    "passwordHash": "$2b$10$pbwhq4FPd2zWABTtR.N1PuAgxharvtLZf2RGo8mGIueqOm7Z0gtAS"
+  },
+  {
+    "id": "1774982227378081z5",
+    "username": "nemeth.zoltan",
+    "name": "Németh Zoltán",
+    "title": "Statikus mérnök",
+    "passwordHash": "$2b$10$.lSvEcs6sAy7vxLMkG7c6e9KZKinf1fl/xum7TY44knBYTrgmZcfe"
+  },
+  {
+    "id": "1774982227500j02n3",
+    "username": "horvath.eszter",
+    "name": "Horváth Eszter",
+    "title": "HR vezető",
+    "passwordHash": "$2b$10$fR4HtVbB6X2.5Si2Ll9FxuRq30XBKKwgy4OLpK47xwCiAzEq.Y1gy"
+  },
+  {
+    "id": "1774982227706rtcey",
+    "username": "balogh.istvan",
+    "name": "Balogh István",
+    "title": "Gépkezelő",
+    "passwordHash": "$2b$10$Qttp5vhroGlxdqxP8/bzhOyjWYwcSCkq6fFv5CqHMqoXlJoT3EYja"
+  },
+  {
+    "id": "1774982227924y8on6",
+    "username": "takacs.marton",
+    "name": "Takács Márton",
+    "title": "Művezető",
+    "passwordHash": "$2b$10$eP/.Ce0MEhS.fCJ5bu2CjO/H4wa4awy/UUT7zWTz4v/aJNpFAwypC"
+  },
+  {
+    "id": "17749822280184wr76",
+    "username": "molnar.katalin",
+    "name": "Molnár Katalin",
+    "title": "Beszerző",
+    "passwordHash": "$2b$10$wip9oVV.IJ0rZdvfdO13U.AuTlF437hoOPS76TfdkaR7pOatO1lwW"
+  },
+  {
+    "id": "1774982228111h7awd",
+    "username": "papp.tamas",
+    "name": "Papp Tamás",
+    "title": "Minőségellenőr",
+    "passwordHash": "$2b$10$P.aV7ubknBCBMPOiQkAGlO60O3viPejvPkT6imoO7UryG9o46aOSO"
+  },
+  {
+    "id": "1774982228205b92p4",
+    "username": "lakatos.bence",
+    "name": "Lakatos Bence",
+    "title": "Földmérő",
+    "passwordHash": "$2b$10$ck3tt.MX52niC6oyP1TJ0OL35wcyYx8jNBbq0LSI9TS4YE80gRNri"
+  },
+  {
+    "id": "1774982228302dl549",
+    "username": "simon.zsolt",
+    "name": "Simon Zsolt",
+    "title": "Gépészeti vezető",
+    "passwordHash": "$2b$10$nwg/H1f9aVJcvgFWS2eqP.QY2tKgFa/XDZcX68xID9Z8SF.SAS0Pa"
+  },
+  {
+    "id": "1774982228403qf6tw",
+    "username": "feher.dani",
+    "name": "Fehér Dániel",
+    "title": "Villanyszerelő mérnök",
+    "passwordHash": "$2b$10$up2REuiQQW/X5ga5A/BiJOXMbNl16S0hpg0D6AmR55zS1Yts5qY6S"
+  },
+  {
+    "id": "1774982228503la2xn",
+    "username": "fekete.attila",
+    "name": "Fekete Attila",
+    "title": "Projektmenedzser",
+    "passwordHash": "$2b$10$jtlBS5TUBI13Gaou5OZOC.B0k34dfe0LqbH7GtIRpOZRhcMm6H3ka"
+  },
+  {
+    "id": "17749822285998g2th",
+    "username": "szilagyi.reka",
+    "name": "Szilágyi Réka",
+    "title": "Asszisztens",
+    "passwordHash": "$2b$10$7Z1YEMsZTcNmfRncJQK0qeqjyt1ZKozhXbe.PY2r31pxacPX2gYZG"
+  },
+  {
+    "id": "1774982228693tsprw",
+    "username": "gal.csaba",
+    "name": "Gál Csaba",
+    "title": "Művezető",
+    "passwordHash": "$2b$10$E5uclZ1t3FvWaT.UH21vxeDSgvqL2cH1eRpuQEeYQ4R83prZ6TOAO"
+  },
+  {
+    "id": "1774982228788afa93",
+    "username": "meszaros.tibor",
+    "name": "Mészáros Tibor",
+    "title": "Raktáros",
+    "passwordHash": "$2b$10$YwqQ54ESd8W3NSd37wnqQe2ZDAtySKzMnmisFPBJEVLza7I9WUFau"
+  },
+  {
+    "id": "1774982228884dvbi9",
+    "username": "orsos.david",
+    "name": "Orsós Dávid",
+    "title": "Biztonságtechnikai ellenőr",
+    "passwordHash": "$2b$10$8ZaVuVxcH10a4kQuuNYKyOghyYy0omgug5k.51a92tN7UrKI3hKoS"
+  },
+  {
+    "id": "177498222898356ey3",
+    "username": "teto.bela",
+    "name": "Nagy Béla",
+    "title": "Tető-Mester Kft. (Ács)",
+    "passwordHash": "$2b$10$Of.OVf34Js5Wgr8ve5MhJu/VIed3Rb0IhrJZzKACY7Yvh4kUXP.Mq"
+  },
+  {
+    "id": "1774982229077trcyj",
+    "username": "teto.karoly",
+    "name": "Kis Károly",
+    "title": "Tető-Mester Kft. (Tetőfedő)",
+    "passwordHash": "$2b$10$wOiBWJFLCcqjakoA2Z1Lxuc.J72UuK53hgTWJsuwyl4sa12K5blay"
+  },
+  {
+    "id": "17749822291675p3ul",
+    "username": "melyaso.geza",
+    "name": "Horváth Géza",
+    "title": "Mélyásó Profik Bt. (Földmunkás)",
+    "passwordHash": "$2b$10$BjYQK5Xosv33jvTu2XeZbeYCzPvyvbn/4D7koD7AdKC.pPzG/nZFq"
+  },
+  {
+    "id": "1774982229258sx3eu",
+    "username": "melyaso.jeno",
+    "name": "Varga Jenő",
+    "title": "Mélyásó Profik Bt. (Földmunkás)",
+    "passwordHash": "$2b$10$fb8PP42GjK0sm1rUHhnTbeLvj37rTMUp2ESpIKRhfFj1rXUJ27ykm"
+  },
+  {
+    "id": "1774982229348m7wbb",
+    "username": "csempe.peter",
+    "name": "Kovács Péter",
+    "title": "Tökéletes Csempe Kft. (Burkoló)",
+    "passwordHash": "$2b$10$a0k2p3RlTSIJOf1bq.8Ek.5PnAh7e/CcwnV1FDFIWepTssH./HNV."
+  },
+  {
+    "id": "177498222952326jrh",
+    "username": "csempe.sandor",
+    "name": "Tóth Sándor",
+    "title": "Tökéletes Csempe Kft. (Burkoló)",
+    "passwordHash": "$2b$10$5lRpFUWnX6I90ijvp0Ma4.wO56GPGr7LustFx2yVTVELPW/3Y1/QG"
+  },
+  {
+    "id": "1774982229622zwe9t",
+    "username": "csempe.tamas",
+    "name": "Németh Tamás",
+    "title": "Tökéletes Csempe Kft. (Segédmunkás)",
+    "passwordHash": "$2b$10$5E4uvMpd22Joj4TiY5qCWeBzRn67Jio4/rpM0ZdzJ.idX1N1XLn0u"
+  },
+  {
+    "id": "1774982229711utt1o",
+    "username": "daru.laci",
+    "name": "Kiss László",
+    "title": "Nagy Darus Szolg. (Darus)",
+    "passwordHash": "$2b$10$ix4zoEBo7Y4./TQsW/ZN8.0ieF.rLrurIkgnfA7fGTZu9YGXVQ8F6"
+  },
+  {
+    "id": "1774982229799d1a7u",
+    "username": "daru.feri",
+    "name": "Szabó Ferenc",
+    "title": "Nagy Darus Szolg. (Darus)",
+    "passwordHash": "$2b$10$vgv6IRpSnan57dqBVRKQlubWEEntxeOnGlVqC0jVsaD7wEZ0ohL9."
+  },
+  {
+    "id": "1774982229887kqcus",
+    "username": "szig.zoli",
+    "name": "Balogh Zoltán",
+    "title": "Szigetelő Mester Kft. (Szigetelő)",
+    "passwordHash": "$2b$10$.4JvN4dHXVnJb/jlPzR6auM98jRcfQwl4cpvXBnqgicOyzPfiIDIq"
+  }
+]

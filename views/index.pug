@@ -1,0 +1,45 @@
+extends layout
+
+block content
+  //- A teljes vezérlőpultot beletesszük a statikus üveg kártyába
+  .card.glass-card-static.p-4.rounded-4.mb-5
+    .d-flex.justify-content-between.align-items-center.mb-4
+      h2.fw-bold Projektek Vezérlőpultja
+      a.btn.btn-outline-success(href="/add") + Új Projekt
+
+    .card-body.p-0.rounded-3.overflow-hidden
+      //- Itt használjuk az új table-glass osztályt!
+      table.table.table-glass.mb-0
+        thead
+          tr
+            th ID
+            th Projekt Neve
+            th Helyszín
+            th Költségvetés
+            th Határidő
+            th Státusz
+            th Műveletek
+        tbody
+          each proj in projects
+            tr
+              td.text-secondary= proj.id
+              td.fw-bold.text-light= proj.name
+              td= proj.location
+              td= proj.budget.toLocaleString('hu-HU') + ' Ft'
+              td= proj.deadline
+              td
+                if proj.status === 'Kész'
+                  span.badge.bg-success.px-2.py-1 Kész
+                else if proj.status === 'Folyamatban'
+                  span.badge.bg-warning.text-dark.px-2.py-1 Folyamatban
+                else if proj.status === 'Késésben'
+                  span.badge.bg-danger.px-2.py-1 Késésben
+                else
+                  span.badge.bg-secondary.px-2.py-1= proj.status
+              td
+                a.btn.btn-sm.btn-outline-info.me-2(href=`/project/${proj.id}`) Megnyitás
+                form(action=`/delete/${proj.id}` method="POST" style="display:inline;")
+                  button.btn.btn-sm.btn-outline-danger(type="submit") Törlés
+          else
+            tr
+              td.text-center.py-4.text-secondary(colspan="7") Jelenleg nincs aktív projekt az adatbázisban.

@@ -1,0 +1,149 @@
+doctype html
+html(lang="hu" data-bs-theme="dark")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title #{title}
+    link(href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet")
+    link(rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css")
+    link(rel="stylesheet", href="/style.css?v=6")
+
+  body.dashboard-bg
+    .dashboard-wrapper
+      //- BAL OLDALI MENÜ (Alapértelmezetten összecsukva a .collapsed osztállyal!)
+      nav#sidebar.sidebar.collapsed
+        .p-3.d-flex.justify-content-between.align-items-center.mb-3
+          span.fs-4.fw-bold.text-light.logo-text 🏗️ Építő
+          button#toggleSidebar.btn.btn-outline-secondary.btn-sm.border-0
+            i.bi.bi-list.fs-5
+        
+        //- Menüpontok
+        .sidebar-menu.d-flex.flex-column
+          a.nav-link(href="/")
+            i.bi.bi-house-door
+            span.menu-text Főoldal
+          a.nav-link(href="/calendar")
+            i.bi.bi-calendar3
+            span.menu-text Naptár
+          a.nav-link(href="/finance")
+            i.bi.bi-cash-coin
+            span.menu-text Pénzügy
+          a.nav-link(href="/projects")
+            i.bi.bi-kanban
+            span.menu-text Projektek
+          a.nav-link(href="/warehouse")
+            i.bi.bi-box-seam
+            span.menu-text Raktár
+          a.nav-link(href="/appointments")
+            i.bi.bi-clock-history
+            span.menu-text Időpontfoglaló
+            
+      //- JOBB OLDALI FŐ TARTALOM
+      .main-content
+        //- Felső információs sáv
+        .top-bar.d-flex.justify-content-between.align-items-center.p-3.rounded-4.mb-4
+          
+          //- BAL OLDAL: Következő Esemény Widget
+          .next-event-widget
+            if nextEvent
+              a.text-decoration-none(href=("/event/" + nextEvent.id))
+                span.badge.bg-success.text-light.p-2.px-3.rounded-pill.shadow-sm.border.border-success
+                  i.bi.bi-lightning-charge-fill.me-2.text-warning
+                  | Következő eseményed: #{nextEvent.date} - #{nextEvent.title}
+            else
+              span.badge.bg-dark.text-secondary.p-2.px-3.rounded-pill.border.border-secondary
+                i.bi.bi-cup-hot.me-2
+                | Nincs közelgő eseményed, dőlj hátra!
+
+          //- JOBB OLDAL: Csengő és Profil
+          .d-flex.align-items-center
+            //- ÉRTESÍTÉSI CSENGŐ
+            .dropdown.me-4
+              button.btn.btn-outline-secondary.border-0.position-relative(type="button" data-bs-toggle="dropdown")
+                i.bi.bi-bell.fs-5
+                if notifications && notifications.length > 0
+                  span.position-absolute.top-0.start-100.translate-middle.badge.rounded-pill.bg-danger(style="font-size: 0.6rem;") #{notifications.length}
+              
+              ul.dropdown-menu.dropdown-menu-end.dropdown-menu-dark.notif-dropdown
+                li: h6.dropdown-header.text-light 🔔 Értesítések
+                if notifications && notifications.length > 0
+                  each notif in notifications
+                    li.position-relative
+                      a.dropdown-item.d-flex.align-items-start.pe-5(href=notif.link)
+                        i.bi.me-2.mt-1(class=(notif.icon + " " + notif.color))
+                        div
+                          strong.d-block= notif.title
+                          small.text-secondary= notif.desc
+                      a.position-absolute.top-50.end-0.translate-middle-y.me-3.text-secondary.fs-5(href=("/notifications/read/" + notif.id) title="Olvasottnak jelöl" style="z-index: 10;")
+                        i.bi.bi-check2-circle
+                else
+                  li: span.dropdown-item.text-secondary.fst-italic Nincs új értesítésed.
+
+            span.text-light.me-4 👤 #{user.name} 
+              span.text-secondary.small (#{user.title})
+            a.btn.btn-sm.btn-outline-danger(href="/logout") Kijelentkezés
+          
+        //- IDE TÖLTŐDNEK BE AZ ALOLDALAK
+        .container-fluid.p-0
+          block content
+
+      //- CSAK A NAPTÁR OLDALON JELENIK MEG A GOMB ÉS AZ ŰRLAP
+      if showCalendarFab
+        button.btn.btn-success.fab-btn(data-bs-toggle="modal" data-bs-target="#newEventModal" title="Új esemény hozzáadása")
+          i.bi.bi-plus-lg
+
+        #newEventModal.modal.fade(tabindex="-1" aria-hidden="true")
+          .modal-dialog.modal-dialog-centered
+            .modal-content.glass-card-static.border-secondary
+              .modal-header.border-secondary
+                h5.modal-title.text-light ➕ Új Naptár Bejegyzés
+                button.btn-close.btn-close-white(type="button" data-bs-dismiss="modal" aria-label="Close")
+              .modal-body
+                form(action="/event/add" method="POST")
+                  .mb-3
+                    label.form-label.text-secondary Esemény neve
+                    input.form-control.bg-transparent.text-light.border-secondary(type="text" name="title" required)
+                  .mb-3
+                    label.form-label.text-secondary Dátum
+                    input.form-control.bg-transparent.text-light.border-secondary(type="date" name="date" required)
+                  .mb-3
+                    label.form-label.text-secondary Szín / Típus
+                    select.form-select.bg-transparent.text-light.border-secondary(name="color")
+                      option(value="bg-primary") 🔵 Kék (Általános)
+                      option(value="bg-success") 🟢 Zöld (Találkozó)
+                      option(value="bg-warning text-dark") 🟡 Sárga (Figyelmeztetés)
+                      option(value="bg-danger") 🔴 Piros (Sürgős)
+                  .mb-3
+                    label.form-label.text-secondary Fő felelős
+                    select.form-select.bg-transparent.text-light.border-secondary(name="assignee")
+                      option(value="") Nincs kijelölve
+                      if allUsers
+                        each u in allUsers
+                          option(value=u.name) #{u.name} (#{u.title})
+                  .mb-4
+                    label.form-label.text-secondary Résztvevők
+                    input.form-control.bg-transparent.text-light.border-secondary(type="text" name="participants" placeholder="pl. Géza, Kőműves csapat")
+                  button.btn.btn-outline-success.w-100(type="submit") Mentés a naptárba
+
+    //- Scriptek és Menü Memória
+    script(src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js")
+    script.
+      document.addEventListener('DOMContentLoaded', () => {
+        const sidebar = document.getElementById('sidebar');
+        const toggleBtn = document.getElementById('toggleSidebar');
+        
+        // 1. Memória beolvasása betöltéskor
+        const savedState = localStorage.getItem('sidebarState');
+        if (savedState === 'expanded') {
+          sidebar.classList.remove('collapsed');
+        } else {
+          sidebar.classList.add('collapsed'); // Alapértelmezetten összecsukva marad
+        }
+        
+        // 2. Kattintáskor állapot mentése
+        toggleBtn.addEventListener('click', () => {
+          sidebar.classList.toggle('collapsed');
+          const isCollapsed = sidebar.classList.contains('collapsed');
+          localStorage.setItem('sidebarState', isCollapsed ? 'collapsed' : 'expanded');
+        });
+      });

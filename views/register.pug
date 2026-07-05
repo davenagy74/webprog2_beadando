@@ -1,0 +1,40 @@
+doctype html
+html(lang="hu" data-bs-theme="dark")
+  head
+    meta(charset="UTF-8")
+    title #{title}
+    link(href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet")
+    //- JAVÍTVA: Verziószám hozzáadva!
+    link(rel="stylesheet", href="/style.css?v=2")
+  body.auth-body
+    .container
+      .row.justify-content-center
+        .col-md-5
+          .card.glass-card.p-4.rounded-4
+            h3.text-center.mb-4 Új munkatárs
+            
+            if error
+              .alert.alert-danger.text-center= error
+            
+            form(action="/register" method="POST")
+              .mb-3
+                label.form-label Teljes Név
+                input.form-control.bg-transparent.text-body.border-secondary(type="text" name="name" required)
+              .mb-3
+                label.form-label Titulus
+                select.form-select.bg-transparent.text-body.border-secondary(name="title" required)
+                  option(value="" disabled selected) Válassz beosztást...
+                  option(value="Mérnök") Mérnök
+                  option(value="Projektmenedzser") Projektmenedzser
+                  option(value="Művezető") Művezető
+              .mb-3
+                label.form-label Felhasználónév
+                input.form-control.bg-transparent.text-body.border-secondary(type="text" name="username" required)
+              .mb-4
+                label.form-label Jelszó
+                input.form-control.bg-transparent.text-body.border-secondary(type="password" name="password" required)
+              
+              button.btn.btn-outline-info.w-100.py-2.fw-bold(type="submit") Regisztráció
+            
+            .text-center.mt-3
+              a(href="/login" class="text-secondary text-decoration-none") Már van fiókom, belépek

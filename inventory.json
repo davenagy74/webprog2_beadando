@@ -1,0 +1,4034 @@
+[
+  {
+    "id": "1",
+    "name": "Porotherm 30 X-therm Tégla",
+    "category": "Alapanyag",
+    "quantity": 12000,
+    "unit": "db",
+    "location": "Kossuth utcai Társasház"
+  },
+  {
+    "id": "2",
+    "name": "Cement (42.5N)",
+    "category": "Alapanyag",
+    "quantity": 350,
+    "unit": "zsák",
+    "location": "Főraktár (Telephely)"
+  },
+  {
+    "id": "3",
+    "name": "Liebherr Toronydaru",
+    "category": "Gép",
+    "quantity": 1,
+    "unit": "db",
+    "location": "Ipari Csarnok felújítás"
+  },
+  {
+    "id": "4",
+    "name": "Nagy teljesítményű Fúrógép",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683173oky7p",
+    "name": "Vízszivattyú (Azonosító: #4485)",
+    "category": "Gép",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683173cup2i",
+    "name": "Kavics (Azonosító: #2744)",
+    "category": "Alapanyag",
+    "quantity": 67,
+    "unit": "fm",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683173j0edk",
+    "name": "Kereszttartó (Azonosító: #3780)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683173naob4",
+    "name": "Homok (Azonosító: #1049)",
+    "category": "Alapanyag",
+    "quantity": 493,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831735s4na",
+    "name": "Zsalutábla (Doka) (Azonosító: #6399)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683173yei4d",
+    "name": "Zsalutábla (Doka) (Azonosító: #8990)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831734jxdp",
+    "name": "Kereszttartó (Azonosító: #9217)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831738nhlh",
+    "name": "Kavics (Azonosító: #5833)",
+    "category": "Alapanyag",
+    "quantity": 426,
+    "unit": "zsák",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "17750706831732sxzj",
+    "name": "Szigetelő lemez (Azonosító: #8500)",
+    "category": "Alapanyag",
+    "quantity": 239,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683173k9wfq",
+    "name": "Kompresszor (Azonosító: #8083)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683173x3884",
+    "name": "Kompresszor (Azonosító: #7587)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174c3ndb",
+    "name": "Ford Transit (Azonosító: #9319)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "17750706831743kdje",
+    "name": "Lézeres szintező (Azonosító: #3592)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174n1gbj",
+    "name": "Üveggyapot (Azonosító: #5950)",
+    "category": "Alapanyag",
+    "quantity": 112,
+    "unit": "zsák",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174zv4fx",
+    "name": "Csemperagasztó (Azonosító: #8846)",
+    "category": "Alapanyag",
+    "quantity": 12,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174duzjr",
+    "name": "Hegesztőgép (Azonosító: #2229)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174tt1rs",
+    "name": "Tetőcserép (Azonosító: #4944)",
+    "category": "Alapanyag",
+    "quantity": 245,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174t8b4f",
+    "name": "Betonkeverő (Azonosító: #9785)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174wj6ej",
+    "name": "Kalapács (Azonosító: #4682)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174ee2ek",
+    "name": "Kereszttartó (Azonosító: #7245)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174tu1f3",
+    "name": "Térkő (Azonosító: #6406)",
+    "category": "Alapanyag",
+    "quantity": 242,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "17750706831743bjq9",
+    "name": "Fiat Ducato (Azonosító: #5034)",
+    "category": "Jármű",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174u9a8n",
+    "name": "Vízszivattyú (Azonosító: #7922)",
+    "category": "Gép",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174e5h4i",
+    "name": "Döngölőbéka (Azonosító: #9037)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174t0zmg",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #7023)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174vilvi",
+    "name": "Korlátelem (Azonosító: #8385)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "177507068317410nlt",
+    "name": "Szigetelő lemez (Azonosító: #2087)",
+    "category": "Alapanyag",
+    "quantity": 463,
+    "unit": "zsák",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174tw655",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #9452)",
+    "category": "Jármű",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174d5hfr",
+    "name": "Csavarbehajtó (Azonosító: #9188)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174qeidu",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #3266)",
+    "category": "Jármű",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174awj8m",
+    "name": "Korlátelem (Azonosító: #1222)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174qg3fe",
+    "name": "Homlokzati állvány keret (Azonosító: #7242)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "177507068317486awf",
+    "name": "Csemperagasztó (Azonosító: #1090)",
+    "category": "Alapanyag",
+    "quantity": 83,
+    "unit": "fm",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174wn9sh",
+    "name": "Kalapács (Azonosító: #8106)",
+    "category": "Szerszám",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174rukp6",
+    "name": "Hőlégfúvó (Azonosító: #5650)",
+    "category": "Szerszám",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831742wn8h",
+    "name": "Sarokcsiszoló (Azonosító: #7052)",
+    "category": "Szerszám",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174s83td",
+    "name": "Kereszttartó (Azonosító: #4701)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317411wc0",
+    "name": "Csemperagasztó (Azonosító: #9443)",
+    "category": "Alapanyag",
+    "quantity": 27,
+    "unit": "fm",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174ylmta",
+    "name": "Zsalutábla (Doka) (Azonosító: #7907)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317433u43",
+    "name": "OSB lap (Azonosító: #1534)",
+    "category": "Alapanyag",
+    "quantity": 459,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317493m9p",
+    "name": "Zsaluolaj (Azonosító: #3893)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174jeafg",
+    "name": "Födémtámasz (Azonosító: #5287)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174io4b7",
+    "name": "Födémtámasz (Azonosító: #8769)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "177507068317488glz",
+    "name": "Ford Transit (Azonosító: #6470)",
+    "category": "Jármű",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174gmbpa",
+    "name": "Ford Ranger (Azonosító: #7647)",
+    "category": "Jármű",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174h9vvo",
+    "name": "Állványpadló (Azonosító: #1499)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174gw3oq",
+    "name": "Állványpadló (Azonosító: #5511)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "17750706831744uthd",
+    "name": "Korlátelem (Azonosító: #5309)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174z3hhm",
+    "name": "Asztali körfűrész (Azonosító: #9530)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174yi1hh",
+    "name": "Áramfejlesztő (Azonosító: #1909)",
+    "category": "Gép",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174clsg4",
+    "name": "Födémtámasz (Azonosító: #1535)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174fok3x",
+    "name": "Korlátelem (Azonosító: #9365)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174kxhmt",
+    "name": "Kavics (Azonosító: #2581)",
+    "category": "Alapanyag",
+    "quantity": 187,
+    "unit": "m3",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174pjcvq",
+    "name": "Billencs Teherautó (Azonosító: #6996)",
+    "category": "Jármű",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174jzw2e",
+    "name": "Kavics (Azonosító: #4892)",
+    "category": "Alapanyag",
+    "quantity": 281,
+    "unit": "m3",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174n40ns",
+    "name": "Kotró-rakodó (JCB) (Azonosító: #8365)",
+    "category": "Jármű",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174iqrd4",
+    "name": "Zsalutábla (Doka) (Azonosító: #1351)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831742fggp",
+    "name": "Hegesztőgép (Azonosító: #6931)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "17750706831742rg3f",
+    "name": "Kézi körfűrész (Azonosító: #3373)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "17750706831740rwhy",
+    "name": "Döngölőbéka (Azonosító: #2097)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174csoz4",
+    "name": "Korlátelem (Azonosító: #3432)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "177507068317460mv1",
+    "name": "Kavics (Azonosító: #5230)",
+    "category": "Alapanyag",
+    "quantity": 444,
+    "unit": "fm",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174lsqm6",
+    "name": "Porotherm 30 Tégla (Azonosító: #1918)",
+    "category": "Alapanyag",
+    "quantity": 295,
+    "unit": "m2",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831746lyab",
+    "name": "Hegesztőgép (Azonosító: #1053)",
+    "category": "Gép",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174jci55",
+    "name": "Asztali körfűrész (Azonosító: #5674)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174t67h7",
+    "name": "Vízcső (KPE) (Azonosító: #7598)",
+    "category": "Alapanyag",
+    "quantity": 57,
+    "unit": "zsák",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174mcobn",
+    "name": "Lapvibrátor (Azonosító: #5286)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174za9cy",
+    "name": "Villanyvezeték (Azonosító: #3732)",
+    "category": "Alapanyag",
+    "quantity": 121,
+    "unit": "m2",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174f9i8k",
+    "name": "Zsaluolaj (Azonosító: #3912)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831746y4wn",
+    "name": "Vízcső (KPE) (Azonosító: #5261)",
+    "category": "Alapanyag",
+    "quantity": 505,
+    "unit": "zsák",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174j16u4",
+    "name": "Porotherm 30 Tégla (Azonosító: #9206)",
+    "category": "Alapanyag",
+    "quantity": 102,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174mazas",
+    "name": "Daruskocsi (Azonosító: #7472)",
+    "category": "Jármű",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831744z1e6",
+    "name": "Kotró-rakodó (JCB) (Azonosító: #6526)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174w9gek",
+    "name": "Üveggyapot (Azonosító: #3797)",
+    "category": "Alapanyag",
+    "quantity": 509,
+    "unit": "zsák",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "177507068317457vfq",
+    "name": "Tetőcserép (Azonosító: #8434)",
+    "category": "Alapanyag",
+    "quantity": 326,
+    "unit": "zsák",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174o4jwu",
+    "name": "Betonacél (10mm) (Azonosító: #3444)",
+    "category": "Alapanyag",
+    "quantity": 109,
+    "unit": "m3",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174jolgl",
+    "name": "Vízmérték (Azonosító: #9724)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174zef1n",
+    "name": "Porotherm 30 Tégla (Azonosító: #1139)",
+    "category": "Alapanyag",
+    "quantity": 70,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831747ervz",
+    "name": "Kavics (Azonosító: #3364)",
+    "category": "Alapanyag",
+    "quantity": 437,
+    "unit": "m2",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174z44p5",
+    "name": "Gipszkarton (Azonosító: #9665)",
+    "category": "Alapanyag",
+    "quantity": 177,
+    "unit": "fm",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174qabws",
+    "name": "Homok (Azonosító: #2477)",
+    "category": "Alapanyag",
+    "quantity": 386,
+    "unit": "m3",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174s0zcf",
+    "name": "Födémtámasz (Azonosító: #1083)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174w63va",
+    "name": "Csemperagasztó (Azonosító: #1889)",
+    "category": "Alapanyag",
+    "quantity": 10,
+    "unit": "fm",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174dxv6c",
+    "name": "Csavarbehajtó (Azonosító: #4512)",
+    "category": "Szerszám",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174tkx64",
+    "name": "Faanyag (Gerenda) (Azonosító: #7710)",
+    "category": "Alapanyag",
+    "quantity": 451,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174iki1b",
+    "name": "Állványpadló (Azonosító: #9101)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174cdsrz",
+    "name": "OSB lap (Azonosító: #5449)",
+    "category": "Alapanyag",
+    "quantity": 350,
+    "unit": "m2",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "17750706831749jdpm",
+    "name": "Tetőcserép (Azonosító: #2246)",
+    "category": "Alapanyag",
+    "quantity": 276,
+    "unit": "m3",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174qcgf3",
+    "name": "Betonacél (10mm) (Azonosító: #1492)",
+    "category": "Alapanyag",
+    "quantity": 429,
+    "unit": "m2",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174cki6o",
+    "name": "Zsalutábla (Doka) (Azonosító: #5551)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174lpfo7",
+    "name": "Gipszkarton (Azonosító: #2448)",
+    "category": "Alapanyag",
+    "quantity": 131,
+    "unit": "zsák",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174p3gf5",
+    "name": "Kalapács (Azonosító: #8992)",
+    "category": "Szerszám",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174vrm3c",
+    "name": "Villanyvezeték (Azonosító: #9468)",
+    "category": "Alapanyag",
+    "quantity": 105,
+    "unit": "fm",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174r1f8h",
+    "name": "Tetőcserép (Azonosító: #7344)",
+    "category": "Alapanyag",
+    "quantity": 370,
+    "unit": "m2",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831741odc3",
+    "name": "Villanyvezeték (Azonosító: #2282)",
+    "category": "Alapanyag",
+    "quantity": 232,
+    "unit": "m2",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "17750706831742cdnc",
+    "name": "Döngölőbéka (Azonosító: #5886)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174y33a4",
+    "name": "Kereszttartó (Azonosító: #6201)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831743j91k",
+    "name": "Homok (Azonosító: #8215)",
+    "category": "Alapanyag",
+    "quantity": 400,
+    "unit": "m3",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174yxsuq",
+    "name": "Üveggyapot (Azonosító: #1861)",
+    "category": "Alapanyag",
+    "quantity": 443,
+    "unit": "zsák",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174quq78",
+    "name": "Ford Transit (Azonosító: #6507)",
+    "category": "Jármű",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174g2hjz",
+    "name": "Üveggyapot (Azonosító: #9411)",
+    "category": "Alapanyag",
+    "quantity": 363,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174d5gw2",
+    "name": "Vízcső (KPE) (Azonosító: #8575)",
+    "category": "Alapanyag",
+    "quantity": 170,
+    "unit": "zsák",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174bortf",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #1542)",
+    "category": "Jármű",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174vxakq",
+    "name": "Daruskocsi (Azonosító: #9416)",
+    "category": "Jármű",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174x2g05",
+    "name": "Gipszkarton (Azonosító: #9482)",
+    "category": "Alapanyag",
+    "quantity": 251,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831741s2a1",
+    "name": "Daruskocsi (Azonosító: #5750)",
+    "category": "Jármű",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174j1mtx",
+    "name": "Ford Transit (Azonosító: #7444)",
+    "category": "Jármű",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174resm1",
+    "name": "Állványpadló (Azonosító: #6232)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831748xosi",
+    "name": "Porotherm 30 Tégla (Azonosító: #1117)",
+    "category": "Alapanyag",
+    "quantity": 63,
+    "unit": "m3",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174rrgoi",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #5194)",
+    "category": "Jármű",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831743tcml",
+    "name": "Kézi körfűrész (Azonosító: #1952)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174s0yhv",
+    "name": "Faanyag (Gerenda) (Azonosító: #9778)",
+    "category": "Alapanyag",
+    "quantity": 120,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831747eakv",
+    "name": "Állványpadló (Azonosító: #8715)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174lr45x",
+    "name": "Ford Transit (Azonosító: #3217)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174qy977",
+    "name": "Állványpadló (Azonosító: #9044)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174nh5iz",
+    "name": "Faanyag (Gerenda) (Azonosító: #9028)",
+    "category": "Alapanyag",
+    "quantity": 173,
+    "unit": "m2",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317459iag",
+    "name": "Cement (42.5N) (Azonosító: #3404)",
+    "category": "Alapanyag",
+    "quantity": 349,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174oyuje",
+    "name": "Döngölőbéka (Azonosító: #3526)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174sgux7",
+    "name": "Billencs Teherautó (Azonosító: #2152)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174u4hyh",
+    "name": "Asztali körfűrész (Azonosító: #6454)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174cffjl",
+    "name": "Kereszttartó (Azonosító: #9530)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831748iduo",
+    "name": "Hőlégfúvó (Azonosító: #1466)",
+    "category": "Szerszám",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174s3xli",
+    "name": "Vízszivattyú (Azonosító: #9967)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174s5ykr",
+    "name": "Porotherm 30 Tégla (Azonosító: #5228)",
+    "category": "Alapanyag",
+    "quantity": 310,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831748zmsu",
+    "name": "Állványpadló (Azonosító: #1322)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174c6sm1",
+    "name": "Tetőcserép (Azonosító: #5546)",
+    "category": "Alapanyag",
+    "quantity": 221,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174h9vfs",
+    "name": "Döngölőbéka (Azonosító: #7685)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174rqojj",
+    "name": "Zsalutábla (Doka) (Azonosító: #2186)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174v3oxa",
+    "name": "Kavics (Azonosító: #1974)",
+    "category": "Alapanyag",
+    "quantity": 200,
+    "unit": "m2",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831744lzbv",
+    "name": "Térkő (Azonosító: #3425)",
+    "category": "Alapanyag",
+    "quantity": 97,
+    "unit": "m2",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174nhm8y",
+    "name": "Kőműves kanál (Azonosító: #4590)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174e9tpo",
+    "name": "Állványpadló (Azonosító: #9125)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174abi9i",
+    "name": "Betonkeverő (Azonosító: #7622)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174fbcnc",
+    "name": "Kotró-rakodó (JCB) (Azonosító: #7419)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831747kz58",
+    "name": "Hegesztőgép (Azonosító: #5016)",
+    "category": "Gép",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174q8cno",
+    "name": "Porotherm 30 Tégla (Azonosító: #4352)",
+    "category": "Alapanyag",
+    "quantity": 85,
+    "unit": "fm",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831744mj6u",
+    "name": "Villanyvezeték (Azonosító: #7049)",
+    "category": "Alapanyag",
+    "quantity": 372,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174emeq7",
+    "name": "Csemperagasztó (Azonosító: #7596)",
+    "category": "Alapanyag",
+    "quantity": 30,
+    "unit": "m3",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174q94t5",
+    "name": "Lapvibrátor (Azonosító: #3673)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174878fi",
+    "name": "OSB lap (Azonosító: #5532)",
+    "category": "Alapanyag",
+    "quantity": 234,
+    "unit": "m2",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "17750706831747j4ju",
+    "name": "Ford Ranger (Azonosító: #9067)",
+    "category": "Jármű",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174o1z6v",
+    "name": "Fiat Ducato (Azonosító: #1922)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174ki5ng",
+    "name": "Homlokzati állvány keret (Azonosító: #8534)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174pj3k1",
+    "name": "Porotherm 30 Tégla (Azonosító: #8377)",
+    "category": "Alapanyag",
+    "quantity": 96,
+    "unit": "zsák",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "17750706831749f3w2",
+    "name": "Sarokcsiszoló (Azonosító: #8283)",
+    "category": "Szerszám",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174f9ib1",
+    "name": "Cement (42.5N) (Azonosító: #5601)",
+    "category": "Alapanyag",
+    "quantity": 506,
+    "unit": "m2",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "17750706831746qmo0",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #9894)",
+    "category": "Jármű",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174ugadv",
+    "name": "Hegesztőgép (Azonosító: #3953)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831748zmun",
+    "name": "Vízcső (KPE) (Azonosító: #2753)",
+    "category": "Alapanyag",
+    "quantity": 222,
+    "unit": "m2",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831746qilj",
+    "name": "Betonacél (10mm) (Azonosító: #4438)",
+    "category": "Alapanyag",
+    "quantity": 432,
+    "unit": "fm",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174ylgy8",
+    "name": "Ford Ranger (Azonosító: #9642)",
+    "category": "Jármű",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174a3zlj",
+    "name": "Kavics (Azonosító: #8790)",
+    "category": "Alapanyag",
+    "quantity": 20,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174tyec7",
+    "name": "Kalapács (Azonosító: #3845)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174sn5g4",
+    "name": "Kompresszor (Azonosító: #1721)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174x3884",
+    "name": "Gipszkarton (Azonosító: #1000)",
+    "category": "Alapanyag",
+    "quantity": 423,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174g730n",
+    "name": "OSB lap (Azonosító: #5923)",
+    "category": "Alapanyag",
+    "quantity": 391,
+    "unit": "zsák",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174aeuu5",
+    "name": "Zsalutábla (Doka) (Azonosító: #9062)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174dogqn",
+    "name": "Tetőcserép (Azonosító: #1294)",
+    "category": "Alapanyag",
+    "quantity": 217,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174hhpz8",
+    "name": "Hegesztőgép (Azonosító: #2667)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174i3x0a",
+    "name": "Cement (42.5N) (Azonosító: #7468)",
+    "category": "Alapanyag",
+    "quantity": 276,
+    "unit": "m3",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174387ym",
+    "name": "Hőlégfúvó (Azonosító: #1805)",
+    "category": "Szerszám",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174gwze9",
+    "name": "Kavics (Azonosító: #3646)",
+    "category": "Alapanyag",
+    "quantity": 463,
+    "unit": "m2",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174kuwue",
+    "name": "Lapvibrátor (Azonosító: #4965)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174y36uz",
+    "name": "Asztali körfűrész (Azonosító: #4213)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831749h99q",
+    "name": "Kotró-rakodó (JCB) (Azonosító: #4123)",
+    "category": "Jármű",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831741avn4",
+    "name": "Kavics (Azonosító: #1893)",
+    "category": "Alapanyag",
+    "quantity": 52,
+    "unit": "fm",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174wqef6",
+    "name": "Sarokcsiszoló (Azonosító: #2170)",
+    "category": "Szerszám",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "17750706831749iocm",
+    "name": "Szigetelő lemez (Azonosító: #3243)",
+    "category": "Alapanyag",
+    "quantity": 286,
+    "unit": "m2",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174etpbz",
+    "name": "Sarokcsiszoló (Azonosító: #3459)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174xp8ey",
+    "name": "Talicska (Azonosító: #2389)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831748iykw",
+    "name": "Lézeres szintező (Azonosító: #5985)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174dta2q",
+    "name": "Tetőcserép (Azonosító: #4621)",
+    "category": "Alapanyag",
+    "quantity": 332,
+    "unit": "m2",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317414sd4",
+    "name": "Kereszttartó (Azonosító: #6117)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174fxnj1",
+    "name": "Faanyag (Gerenda) (Azonosító: #7130)",
+    "category": "Alapanyag",
+    "quantity": 286,
+    "unit": "zsák",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174ofbw8",
+    "name": "Porotherm 30 Tégla (Azonosító: #6046)",
+    "category": "Alapanyag",
+    "quantity": 107,
+    "unit": "zsák",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174o3sxh",
+    "name": "Kereszttartó (Azonosító: #4371)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174aov50",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #6033)",
+    "category": "Jármű",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "177507068317444xgq",
+    "name": "Cement (42.5N) (Azonosító: #6912)",
+    "category": "Alapanyag",
+    "quantity": 39,
+    "unit": "fm",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174h6wb6",
+    "name": "Villanyvezeték (Azonosító: #6455)",
+    "category": "Alapanyag",
+    "quantity": 466,
+    "unit": "fm",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174qdk2i",
+    "name": "Lapvibrátor (Azonosító: #6686)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "177507068317430uq8",
+    "name": "Homlokzati állvány keret (Azonosító: #2756)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174712mw",
+    "name": "Asztali körfűrész (Azonosító: #3546)",
+    "category": "Gép",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174ddpes",
+    "name": "Gipszkarton (Azonosító: #2567)",
+    "category": "Alapanyag",
+    "quantity": 52,
+    "unit": "m2",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174hn74e",
+    "name": "Kavics (Azonosító: #2076)",
+    "category": "Alapanyag",
+    "quantity": 393,
+    "unit": "m2",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174g9mvh",
+    "name": "Villanyvezeték (Azonosító: #9103)",
+    "category": "Alapanyag",
+    "quantity": 391,
+    "unit": "m3",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174vxo8q",
+    "name": "Kézi körfűrész (Azonosító: #4279)",
+    "category": "Szerszám",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174gyign",
+    "name": "Zsalutábla (Doka) (Azonosító: #3902)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174cx1pu",
+    "name": "Szigetelő lemez (Azonosító: #4809)",
+    "category": "Alapanyag",
+    "quantity": 417,
+    "unit": "fm",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831748wjvu",
+    "name": "Porotherm 30 Tégla (Azonosító: #8154)",
+    "category": "Alapanyag",
+    "quantity": 97,
+    "unit": "fm",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174vcfpk",
+    "name": "Szigetelő lemez (Azonosító: #5270)",
+    "category": "Alapanyag",
+    "quantity": 334,
+    "unit": "m2",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "177507068317451jq1",
+    "name": "Szigetelő lemez (Azonosító: #4550)",
+    "category": "Alapanyag",
+    "quantity": 374,
+    "unit": "m2",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174f1x4j",
+    "name": "Födémtámasz (Azonosító: #2830)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174yi2iu",
+    "name": "Áramfejlesztő (Azonosító: #9952)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174ykvm5",
+    "name": "Csemperagasztó (Azonosító: #3102)",
+    "category": "Alapanyag",
+    "quantity": 290,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "177507068317428i8t",
+    "name": "Kalapács (Azonosító: #8318)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174x5va2",
+    "name": "Kompresszor (Azonosító: #6489)",
+    "category": "Gép",
+    "quantity": 8,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174jrmaf",
+    "name": "Csemperagasztó (Azonosító: #4405)",
+    "category": "Alapanyag",
+    "quantity": 67,
+    "unit": "zsák",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174y10j9",
+    "name": "Hőlégfúvó (Azonosító: #7071)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174vqqj9",
+    "name": "Betonkeverő (Azonosító: #6464)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174o06jb",
+    "name": "Ford Transit (Azonosító: #7227)",
+    "category": "Jármű",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174zk2bo",
+    "name": "Kereszttartó (Azonosító: #2140)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174cvxy3",
+    "name": "Cement (42.5N) (Azonosító: #2895)",
+    "category": "Alapanyag",
+    "quantity": 338,
+    "unit": "m2",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174m46jj",
+    "name": "Kavics (Azonosító: #9517)",
+    "category": "Alapanyag",
+    "quantity": 254,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174kaf9i",
+    "name": "Üveggyapot (Azonosító: #9951)",
+    "category": "Alapanyag",
+    "quantity": 71,
+    "unit": "zsák",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831742fxph",
+    "name": "Kavics (Azonosító: #1380)",
+    "category": "Alapanyag",
+    "quantity": 430,
+    "unit": "fm",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174wag6l",
+    "name": "Állványpadló (Azonosító: #3698)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174ho5k8",
+    "name": "Kompresszor (Azonosító: #7054)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174241ny",
+    "name": "Szigetelő lemez (Azonosító: #9232)",
+    "category": "Alapanyag",
+    "quantity": 44,
+    "unit": "m3",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831746ka4x",
+    "name": "Csavarbehajtó (Azonosító: #9475)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174d88ay",
+    "name": "OSB lap (Azonosító: #2869)",
+    "category": "Alapanyag",
+    "quantity": 390,
+    "unit": "zsák",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174qac2u",
+    "name": "Üveggyapot (Azonosító: #3594)",
+    "category": "Alapanyag",
+    "quantity": 127,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174tdij6",
+    "name": "Cement (42.5N) (Azonosító: #7647)",
+    "category": "Alapanyag",
+    "quantity": 90,
+    "unit": "zsák",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "17750706831740iurm",
+    "name": "Födémtámasz (Azonosító: #9825)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174f6med",
+    "name": "Porotherm 30 Tégla (Azonosító: #2269)",
+    "category": "Alapanyag",
+    "quantity": 458,
+    "unit": "m2",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174xjpwc",
+    "name": "Fúrógép (Azonosító: #5132)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174qzk8a",
+    "name": "Szigetelő lemez (Azonosító: #6128)",
+    "category": "Alapanyag",
+    "quantity": 421,
+    "unit": "m3",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174e13y2",
+    "name": "Üveggyapot (Azonosító: #4795)",
+    "category": "Alapanyag",
+    "quantity": 199,
+    "unit": "zsák",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174hyo83",
+    "name": "Asztali körfűrész (Azonosító: #6978)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174fots1",
+    "name": "Cement (42.5N) (Azonosító: #2178)",
+    "category": "Alapanyag",
+    "quantity": 187,
+    "unit": "m3",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174rc5sj",
+    "name": "Asztali körfűrész (Azonosító: #5163)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174pz29j",
+    "name": "Vízszivattyú (Azonosító: #7380)",
+    "category": "Gép",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174x20mf",
+    "name": "Fúrógép (Azonosító: #4307)",
+    "category": "Szerszám",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "17750706831740rviz",
+    "name": "Állványpadló (Azonosító: #4559)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "177507068317406wva",
+    "name": "Fúrógép (Azonosító: #4043)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174dl2vq",
+    "name": "Talicska (Azonosító: #2228)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174ko3ev",
+    "name": "Korlátelem (Azonosító: #6699)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174ap982",
+    "name": "Kotró-rakodó (JCB) (Azonosító: #8371)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174oxr0i",
+    "name": "Kőműves kanál (Azonosító: #5709)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174c8g6o",
+    "name": "Vízszivattyú (Azonosító: #2461)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174r499a",
+    "name": "Zsalutábla (Doka) (Azonosító: #8962)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831748tpfp",
+    "name": "Vízszivattyú (Azonosító: #7933)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174oyvxa",
+    "name": "OSB lap (Azonosító: #3815)",
+    "category": "Alapanyag",
+    "quantity": 320,
+    "unit": "m2",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831744tdrn",
+    "name": "Talicska (Azonosító: #6328)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174gi3dp",
+    "name": "Asztali körfűrész (Azonosító: #4992)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174h71ab",
+    "name": "Homlokzati állvány keret (Azonosító: #5012)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174sl5sd",
+    "name": "Zsaluolaj (Azonosító: #7620)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174a7xd4",
+    "name": "Ford Transit (Azonosító: #8881)",
+    "category": "Jármű",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174gf4vk",
+    "name": "Zsalutábla (Doka) (Azonosító: #1510)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "17750706831748pnif",
+    "name": "Lézeres szintező (Azonosító: #7643)",
+    "category": "Szerszám",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174jkw3j",
+    "name": "Lézeres szintező (Azonosító: #6753)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174vz4nh",
+    "name": "Vízszivattyú (Azonosító: #5272)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174yaofj",
+    "name": "Térkő (Azonosító: #1884)",
+    "category": "Alapanyag",
+    "quantity": 230,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174y52w2",
+    "name": "Kereszttartó (Azonosító: #8574)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174ed7gl",
+    "name": "Hegesztőgép (Azonosító: #7366)",
+    "category": "Gép",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174g6q9p",
+    "name": "Zsaluolaj (Azonosító: #2399)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174sqcde",
+    "name": "Betonacél (10mm) (Azonosító: #9755)",
+    "category": "Alapanyag",
+    "quantity": 507,
+    "unit": "fm",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831746pt6c",
+    "name": "Zsaluolaj (Azonosító: #6935)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174fvd1n",
+    "name": "Állványpadló (Azonosító: #1755)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174a12ji",
+    "name": "Kavics (Azonosító: #7879)",
+    "category": "Alapanyag",
+    "quantity": 57,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174atbt6",
+    "name": "Betonkeverő (Azonosító: #2291)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174r0xrn",
+    "name": "Zsaluolaj (Azonosító: #3522)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "17750706831742tmdg",
+    "name": "Zsalutábla (Doka) (Azonosító: #3163)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174awo89",
+    "name": "Üveggyapot (Azonosító: #3595)",
+    "category": "Alapanyag",
+    "quantity": 451,
+    "unit": "zsák",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831743nlun",
+    "name": "Vízcső (KPE) (Azonosító: #7623)",
+    "category": "Alapanyag",
+    "quantity": 217,
+    "unit": "fm",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174wseoq",
+    "name": "Térkő (Azonosító: #7750)",
+    "category": "Alapanyag",
+    "quantity": 505,
+    "unit": "m2",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174ydgpg",
+    "name": "Talicska (Azonosító: #7766)",
+    "category": "Szerszám",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174nrko1",
+    "name": "Vízcső (KPE) (Azonosító: #1219)",
+    "category": "Alapanyag",
+    "quantity": 139,
+    "unit": "zsák",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174o8rb3",
+    "name": "Kavics (Azonosító: #7323)",
+    "category": "Alapanyag",
+    "quantity": 212,
+    "unit": "fm",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "177507068317423aua",
+    "name": "Kőműves kanál (Azonosító: #9254)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174ukh31",
+    "name": "Porotherm 30 Tégla (Azonosító: #2490)",
+    "category": "Alapanyag",
+    "quantity": 327,
+    "unit": "m3",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174uhxwt",
+    "name": "Lézeres szintező (Azonosító: #8093)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174d1g23",
+    "name": "Áramfejlesztő (Azonosító: #4389)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174w1i81",
+    "name": "Hőlégfúvó (Azonosító: #5218)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174oeift",
+    "name": "OSB lap (Azonosító: #7138)",
+    "category": "Alapanyag",
+    "quantity": 458,
+    "unit": "m3",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831744zmjt",
+    "name": "Sarokcsiszoló (Azonosító: #1871)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174q3s5a",
+    "name": "Homok (Azonosító: #4186)",
+    "category": "Alapanyag",
+    "quantity": 387,
+    "unit": "m3",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "17750706831742j6wl",
+    "name": "Lapvibrátor (Azonosító: #3429)",
+    "category": "Gép",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "17750706831741t4ee",
+    "name": "Csavarbehajtó (Azonosító: #1675)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174of65n",
+    "name": "Gipszkarton (Azonosító: #9823)",
+    "category": "Alapanyag",
+    "quantity": 200,
+    "unit": "m2",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174br8rj",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #5094)",
+    "category": "Jármű",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174s4ymi",
+    "name": "Üveggyapot (Azonosító: #8574)",
+    "category": "Alapanyag",
+    "quantity": 392,
+    "unit": "m3",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174n0nid",
+    "name": "Gipszkarton (Azonosító: #7120)",
+    "category": "Alapanyag",
+    "quantity": 47,
+    "unit": "fm",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "17750706831740drid",
+    "name": "Zsalutábla (Doka) (Azonosító: #8380)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831747re99",
+    "name": "Zsaluolaj (Azonosító: #9520)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174guskf",
+    "name": "Porotherm 30 Tégla (Azonosító: #5514)",
+    "category": "Alapanyag",
+    "quantity": 87,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174b7gvm",
+    "name": "Asztali körfűrész (Azonosító: #5167)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174h0o7x",
+    "name": "Vízcső (KPE) (Azonosító: #1886)",
+    "category": "Alapanyag",
+    "quantity": 273,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174ytuie",
+    "name": "Lézeres szintező (Azonosító: #7192)",
+    "category": "Szerszám",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174oogow",
+    "name": "Betonkeverő (Azonosító: #8828)",
+    "category": "Gép",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174hqxzv",
+    "name": "Állványpadló (Azonosító: #9957)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174ct7ib",
+    "name": "Kalapács (Azonosító: #1197)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831743itxq",
+    "name": "Állványpadló (Azonosító: #4794)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174p5ac2",
+    "name": "OSB lap (Azonosító: #3025)",
+    "category": "Alapanyag",
+    "quantity": 467,
+    "unit": "zsák",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174j12gd",
+    "name": "Talicska (Azonosító: #7177)",
+    "category": "Szerszám",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174idshq",
+    "name": "Lézeres szintező (Azonosító: #8638)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174xd5qo",
+    "name": "Állványpadló (Azonosító: #7791)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174qbavr",
+    "name": "Asztali körfűrész (Azonosító: #6552)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174s2ysv",
+    "name": "Asztali körfűrész (Azonosító: #7790)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174389pr",
+    "name": "Porotherm 30 Tégla (Azonosító: #1393)",
+    "category": "Alapanyag",
+    "quantity": 403,
+    "unit": "m3",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174r9orw",
+    "name": "Lapvibrátor (Azonosító: #5150)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "177507068317488vcd",
+    "name": "Zsaluolaj (Azonosító: #3436)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "177507068317485e4b",
+    "name": "Kereszttartó (Azonosító: #9386)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174tl810",
+    "name": "Ford Transit (Azonosító: #7479)",
+    "category": "Jármű",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174twh9p",
+    "name": "Korlátelem (Azonosító: #1298)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174dn67j",
+    "name": "Korlátelem (Azonosító: #4085)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "177507068317412suv",
+    "name": "Szigetelő lemez (Azonosító: #2583)",
+    "category": "Alapanyag",
+    "quantity": 386,
+    "unit": "zsák",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "17750706831748se9t",
+    "name": "Homlokzati állvány keret (Azonosító: #6140)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174h9t2i",
+    "name": "Betonacél (10mm) (Azonosító: #9950)",
+    "category": "Alapanyag",
+    "quantity": 96,
+    "unit": "fm",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174oonw5",
+    "name": "Kavics (Azonosító: #6001)",
+    "category": "Alapanyag",
+    "quantity": 296,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174s8wil",
+    "name": "Lézeres szintező (Azonosító: #2455)",
+    "category": "Szerszám",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174hf5g0",
+    "name": "Kalapács (Azonosító: #9558)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174n8v4l",
+    "name": "Ford Transit (Azonosító: #6603)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174ke3x4",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #7924)",
+    "category": "Jármű",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174kqzts",
+    "name": "Térkő (Azonosító: #1331)",
+    "category": "Alapanyag",
+    "quantity": 269,
+    "unit": "fm",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174ehlzj",
+    "name": "Kompresszor (Azonosító: #1271)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174lqkhx",
+    "name": "Lézeres szintező (Azonosító: #6570)",
+    "category": "Szerszám",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317452jdm",
+    "name": "Vízmérték (Azonosító: #8698)",
+    "category": "Szerszám",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831741jqaz",
+    "name": "Kavics (Azonosító: #3044)",
+    "category": "Alapanyag",
+    "quantity": 82,
+    "unit": "zsák",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174uj7l5",
+    "name": "Ford Ranger (Azonosító: #1339)",
+    "category": "Jármű",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174jjl98",
+    "name": "Vízszivattyú (Azonosító: #5258)",
+    "category": "Gép",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174n69m4",
+    "name": "Korlátelem (Azonosító: #2297)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831747ey3g",
+    "name": "OSB lap (Azonosító: #5363)",
+    "category": "Alapanyag",
+    "quantity": 505,
+    "unit": "fm",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174s4n9z",
+    "name": "Kereszttartó (Azonosító: #1392)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174tce8a",
+    "name": "Zsaluolaj (Azonosító: #4260)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831748cl73",
+    "name": "Kereszttartó (Azonosító: #4446)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174wskoa",
+    "name": "Döngölőbéka (Azonosító: #7354)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174fdgz4",
+    "name": "Kézi körfűrész (Azonosító: #5906)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174sqxjd",
+    "name": "Faanyag (Gerenda) (Azonosító: #7428)",
+    "category": "Alapanyag",
+    "quantity": 471,
+    "unit": "zsák",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174urb8v",
+    "name": "Homlokzati állvány keret (Azonosító: #7556)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174zsixh",
+    "name": "Zsaluolaj (Azonosító: #6567)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174349w8",
+    "name": "Fiat Ducato (Azonosító: #7922)",
+    "category": "Jármű",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174wtg1t",
+    "name": "Homok (Azonosító: #3273)",
+    "category": "Alapanyag",
+    "quantity": 116,
+    "unit": "fm",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174i8rm6",
+    "name": "Korlátelem (Azonosító: #8716)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "17750706831746cmv2",
+    "name": "Zsalutábla (Doka) (Azonosító: #2672)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174e6ikp",
+    "name": "Hegesztőgép (Azonosító: #4322)",
+    "category": "Gép",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "177507068317490tu6",
+    "name": "Vízcső (KPE) (Azonosító: #7389)",
+    "category": "Alapanyag",
+    "quantity": 27,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174q98jh",
+    "name": "Faanyag (Gerenda) (Azonosító: #2445)",
+    "category": "Alapanyag",
+    "quantity": 286,
+    "unit": "m2",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174vcz7t",
+    "name": "Kotró-rakodó (JCB) (Azonosító: #5586)",
+    "category": "Jármű",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174uzirg",
+    "name": "Döngölőbéka (Azonosító: #6444)",
+    "category": "Gép",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174rxqdc",
+    "name": "Vízmérték (Azonosító: #3015)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174e4nl2",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #2784)",
+    "category": "Jármű",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831749y1lw",
+    "name": "Döngölőbéka (Azonosító: #7947)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174bm5gd",
+    "name": "Kavics (Azonosító: #2869)",
+    "category": "Alapanyag",
+    "quantity": 451,
+    "unit": "zsák",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174xrukq",
+    "name": "Gipszkarton (Azonosító: #8444)",
+    "category": "Alapanyag",
+    "quantity": 480,
+    "unit": "m2",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174uskwr",
+    "name": "Zsaluolaj (Azonosító: #9585)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831745vvg0",
+    "name": "Talicska (Azonosító: #3522)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174iev3d",
+    "name": "Betonacél (10mm) (Azonosító: #6540)",
+    "category": "Alapanyag",
+    "quantity": 457,
+    "unit": "fm",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "177507068317491hcc",
+    "name": "Homok (Azonosító: #2381)",
+    "category": "Alapanyag",
+    "quantity": 23,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831740bhpi",
+    "name": "Zsaluolaj (Azonosító: #6358)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174zqae3",
+    "name": "Zsaluolaj (Azonosító: #1159)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831742f1uq",
+    "name": "Porotherm 30 Tégla (Azonosító: #3004)",
+    "category": "Alapanyag",
+    "quantity": 289,
+    "unit": "m3",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831749r06o",
+    "name": "Homok (Azonosító: #3157)",
+    "category": "Alapanyag",
+    "quantity": 457,
+    "unit": "m2",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174d3tvr",
+    "name": "Asztali körfűrész (Azonosító: #3426)",
+    "category": "Gép",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174883kq",
+    "name": "Üveggyapot (Azonosító: #2390)",
+    "category": "Alapanyag",
+    "quantity": 101,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174819fs",
+    "name": "Homlokzati állvány keret (Azonosító: #3786)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174fbp19",
+    "name": "Csemperagasztó (Azonosító: #2290)",
+    "category": "Alapanyag",
+    "quantity": 90,
+    "unit": "zsák",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174l6nim",
+    "name": "Faanyag (Gerenda) (Azonosító: #3103)",
+    "category": "Alapanyag",
+    "quantity": 268,
+    "unit": "zsák",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174uuwjw",
+    "name": "Állványpadló (Azonosító: #7867)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174x431g",
+    "name": "Villanyvezeték (Azonosító: #3588)",
+    "category": "Alapanyag",
+    "quantity": 183,
+    "unit": "zsák",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174ayaa9",
+    "name": "Kavics (Azonosító: #8640)",
+    "category": "Alapanyag",
+    "quantity": 259,
+    "unit": "m3",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "177507068317466o5x",
+    "name": "Kézi körfűrész (Azonosító: #1564)",
+    "category": "Szerszám",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174iwcmv",
+    "name": "Kereszttartó (Azonosító: #3045)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174o907n",
+    "name": "Daruskocsi (Azonosító: #8854)",
+    "category": "Jármű",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174mgcmr",
+    "name": "Lapvibrátor (Azonosító: #9138)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174e60gq",
+    "name": "Fiat Ducato (Azonosító: #9937)",
+    "category": "Jármű",
+    "quantity": 8,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831746bj5i",
+    "name": "Födémtámasz (Azonosító: #4218)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "17750706831744i43g",
+    "name": "Talicska (Azonosító: #1592)",
+    "category": "Szerszám",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174x1f8h",
+    "name": "Kereszttartó (Azonosító: #2815)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831742trcb",
+    "name": "Hőlégfúvó (Azonosító: #9076)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174bjgsy",
+    "name": "Fiat Ducato (Azonosító: #6485)",
+    "category": "Jármű",
+    "quantity": 8,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317488pmi",
+    "name": "Betonacél (10mm) (Azonosító: #2388)",
+    "category": "Alapanyag",
+    "quantity": 412,
+    "unit": "m2",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174p8un4",
+    "name": "Hegesztőgép (Azonosító: #7025)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174l1whz",
+    "name": "Üveggyapot (Azonosító: #1782)",
+    "category": "Alapanyag",
+    "quantity": 194,
+    "unit": "m3",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174jxxy3",
+    "name": "Talicska (Azonosító: #9650)",
+    "category": "Szerszám",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174wnqoh",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #3481)",
+    "category": "Jármű",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174a0bq1",
+    "name": "Zsaluolaj (Azonosító: #4134)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174mggfy",
+    "name": "Kalapács (Azonosító: #4107)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "17750706831749gl8q",
+    "name": "Gipszkarton (Azonosító: #4128)",
+    "category": "Alapanyag",
+    "quantity": 242,
+    "unit": "m2",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174mkhfn",
+    "name": "Hegesztőgép (Azonosító: #3131)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174ieghy",
+    "name": "OSB lap (Azonosító: #7461)",
+    "category": "Alapanyag",
+    "quantity": 370,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174mb9uf",
+    "name": "Sarokcsiszoló (Azonosító: #9693)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174uuo3h",
+    "name": "Hegesztőgép (Azonosító: #5538)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683174c5lek",
+    "name": "Homlokzati állvány keret (Azonosító: #3037)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174fq3xa",
+    "name": "Korlátelem (Azonosító: #3425)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174w0yvw",
+    "name": "Födémtámasz (Azonosító: #5703)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174yyi7x",
+    "name": "Áramfejlesztő (Azonosító: #4261)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174dwlez",
+    "name": "Térkő (Azonosító: #6030)",
+    "category": "Alapanyag",
+    "quantity": 469,
+    "unit": "m2",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174qotx4",
+    "name": "Térkő (Azonosító: #4009)",
+    "category": "Alapanyag",
+    "quantity": 334,
+    "unit": "m3",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683174st92i",
+    "name": "Hőlégfúvó (Azonosító: #9189)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174mzd8w",
+    "name": "Kézi körfűrész (Azonosító: #7323)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174v55hj",
+    "name": "Tetőcserép (Azonosító: #9202)",
+    "category": "Alapanyag",
+    "quantity": 301,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174smfgr",
+    "name": "Cement (42.5N) (Azonosító: #7103)",
+    "category": "Alapanyag",
+    "quantity": 252,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174uzgvr",
+    "name": "Lapvibrátor (Azonosító: #1963)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174zd8i4",
+    "name": "Födémtámasz (Azonosító: #3143)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174asssn",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #7544)",
+    "category": "Jármű",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831748sv9i",
+    "name": "OSB lap (Azonosító: #9506)",
+    "category": "Alapanyag",
+    "quantity": 288,
+    "unit": "zsák",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174fd1fl",
+    "name": "Kereszttartó (Azonosító: #6224)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831740lbn0",
+    "name": "Kavics (Azonosító: #3386)",
+    "category": "Alapanyag",
+    "quantity": 94,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683174sfk33",
+    "name": "Fiat Ducato (Azonosító: #6900)",
+    "category": "Jármű",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831741s95b",
+    "name": "Kompresszor (Azonosító: #2856)",
+    "category": "Gép",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831743rw8s",
+    "name": "Korlátelem (Azonosító: #7425)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174z3pfr",
+    "name": "Lapvibrátor (Azonosító: #3041)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174afcbo",
+    "name": "Födémtámasz (Azonosító: #5870)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174nd9xz",
+    "name": "Homok (Azonosító: #3475)",
+    "category": "Alapanyag",
+    "quantity": 151,
+    "unit": "m3",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683174ybg8r",
+    "name": "Térkő (Azonosító: #9785)",
+    "category": "Alapanyag",
+    "quantity": 171,
+    "unit": "m3",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831746bdas",
+    "name": "Fúrógép (Azonosító: #4286)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174nyco3",
+    "name": "Kereszttartó (Azonosító: #7264)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174f306f",
+    "name": "Zsalutábla (Doka) (Azonosító: #3720)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317400fnb",
+    "name": "Vízmérték (Azonosító: #4459)",
+    "category": "Szerszám",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "17750706831747wzbi",
+    "name": "Ford Transit (Azonosító: #2490)",
+    "category": "Jármű",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174l7msh",
+    "name": "Zsalutábla (Doka) (Azonosító: #6861)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831748h6me",
+    "name": "Villanyvezeték (Azonosító: #7203)",
+    "category": "Alapanyag",
+    "quantity": 336,
+    "unit": "zsák",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174uyntm",
+    "name": "Talicska (Azonosító: #3115)",
+    "category": "Szerszám",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174s31ns",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #4795)",
+    "category": "Jármű",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174c7ogm",
+    "name": "Csavarbehajtó (Azonosító: #5589)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "177507068317476aja",
+    "name": "Homok (Azonosító: #1210)",
+    "category": "Alapanyag",
+    "quantity": 63,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831747tkvu",
+    "name": "Zsalutábla (Doka) (Azonosító: #8821)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174m0ahf",
+    "name": "Homok (Azonosító: #2293)",
+    "category": "Alapanyag",
+    "quantity": 198,
+    "unit": "fm",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "17750706831741fa44",
+    "name": "Csavarbehajtó (Azonosító: #9686)",
+    "category": "Szerszám",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174unfln",
+    "name": "Gipszkarton (Azonosító: #4163)",
+    "category": "Alapanyag",
+    "quantity": 74,
+    "unit": "m3",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683174dyecr",
+    "name": "Kereszttartó (Azonosító: #6480)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831744vk14",
+    "name": "Zsalutábla (Doka) (Azonosító: #4764)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "17750706831744pifh",
+    "name": "Porotherm 30 Tégla (Azonosító: #7710)",
+    "category": "Alapanyag",
+    "quantity": 266,
+    "unit": "fm",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "177507068317411un3",
+    "name": "Sarokcsiszoló (Azonosító: #6338)",
+    "category": "Szerszám",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683174tmn61",
+    "name": "Döngölőbéka (Azonosító: #7175)",
+    "category": "Gép",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174rw00h",
+    "name": "Betonkeverő (Azonosító: #6025)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174kwa0r",
+    "name": "Tetőcserép (Azonosító: #4906)",
+    "category": "Alapanyag",
+    "quantity": 491,
+    "unit": "fm",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317407glu",
+    "name": "Kőműves kanál (Azonosító: #6469)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174qqvpe",
+    "name": "Csemperagasztó (Azonosító: #6166)",
+    "category": "Alapanyag",
+    "quantity": 290,
+    "unit": "zsák",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683174tyz65",
+    "name": "OSB lap (Azonosító: #6003)",
+    "category": "Alapanyag",
+    "quantity": 115,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174c2ne9",
+    "name": "Hőlégfúvó (Azonosító: #3861)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174726tb",
+    "name": "Asztali körfűrész (Azonosító: #6487)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831747dtlr",
+    "name": "Zsaluolaj (Azonosító: #8470)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831741zoev",
+    "name": "Ford Ranger (Azonosító: #7523)",
+    "category": "Jármű",
+    "quantity": 6,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174ikq80",
+    "name": "Zsaluolaj (Azonosító: #7581)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "177507068317421nfr",
+    "name": "Fiat Ducato (Azonosító: #9402)",
+    "category": "Jármű",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831742xm0d",
+    "name": "Csavarbehajtó (Azonosító: #8425)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683174b85fp",
+    "name": "Vízcső (KPE) (Azonosító: #8617)",
+    "category": "Alapanyag",
+    "quantity": 188,
+    "unit": "zsák",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174cee9l",
+    "name": "Térkő (Azonosító: #7292)",
+    "category": "Alapanyag",
+    "quantity": 489,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683174pu6bl",
+    "name": "Kézi körfűrész (Azonosító: #1900)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831743pnfr",
+    "name": "Kompresszor (Azonosító: #6346)",
+    "category": "Gép",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683174zw8jo",
+    "name": "Kereszttartó (Azonosító: #4007)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831742vpok",
+    "name": "Homlokzati állvány keret (Azonosító: #6467)",
+    "category": "Állvány / Zsalu",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683175z9vwu",
+    "name": "Korlátelem (Azonosító: #7919)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175t3x1u",
+    "name": "Porotherm 30 Tégla (Azonosító: #5958)",
+    "category": "Alapanyag",
+    "quantity": 408,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683175xz5kh",
+    "name": "Térkő (Azonosító: #9168)",
+    "category": "Alapanyag",
+    "quantity": 138,
+    "unit": "m3",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "17750706831752z6qr",
+    "name": "Betonacél (10mm) (Azonosító: #9131)",
+    "category": "Alapanyag",
+    "quantity": 31,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683175338dl",
+    "name": "Billencs Teherautó (Azonosító: #8444)",
+    "category": "Jármű",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683175f8vbf",
+    "name": "Üveggyapot (Azonosító: #2028)",
+    "category": "Alapanyag",
+    "quantity": 170,
+    "unit": "fm",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683175uikak",
+    "name": "Födémtámasz (Azonosító: #9595)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831752rcw4",
+    "name": "Cement (42.5N) (Azonosító: #3032)",
+    "category": "Alapanyag",
+    "quantity": 207,
+    "unit": "m2",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683175vc6tc",
+    "name": "Tetőcserép (Azonosító: #3770)",
+    "category": "Alapanyag",
+    "quantity": 287,
+    "unit": "fm",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683175aemin",
+    "name": "Hegesztőgép (Azonosító: #9319)",
+    "category": "Gép",
+    "quantity": 2,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683175wq5yj",
+    "name": "OSB lap (Azonosító: #2013)",
+    "category": "Alapanyag",
+    "quantity": 168,
+    "unit": "m3",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683175n9z2r",
+    "name": "Fiat Ducato (Azonosító: #3063)",
+    "category": "Jármű",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683175f39xl",
+    "name": "Üveggyapot (Azonosító: #1430)",
+    "category": "Alapanyag",
+    "quantity": 117,
+    "unit": "zsák",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683175irmuv",
+    "name": "Zsalutábla (Doka) (Azonosító: #8396)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831751km83",
+    "name": "Homlokrakodó (Bobcat) (Azonosító: #6996)",
+    "category": "Jármű",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683175dpps2",
+    "name": "Tetőcserép (Azonosító: #2942)",
+    "category": "Alapanyag",
+    "quantity": 448,
+    "unit": "m2",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831757z68u",
+    "name": "Kompresszor (Azonosító: #8569)",
+    "category": "Gép",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683175879wn",
+    "name": "Cement (42.5N) (Azonosító: #5697)",
+    "category": "Alapanyag",
+    "quantity": 305,
+    "unit": "fm",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683175vs4rz",
+    "name": "Zsalutábla (Doka) (Azonosító: #9662)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683175mfjny",
+    "name": "Csemperagasztó (Azonosító: #6320)",
+    "category": "Alapanyag",
+    "quantity": 290,
+    "unit": "zsák",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175wdsd0",
+    "name": "Kompresszor (Azonosító: #3742)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683175d72zv",
+    "name": "Zsaluolaj (Azonosító: #8813)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683175si3c5",
+    "name": "Döngölőbéka (Azonosító: #7467)",
+    "category": "Gép",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683175kttii",
+    "name": "Kotró-rakodó (JCB) (Azonosító: #1044)",
+    "category": "Jármű",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "17750706831759wuo0",
+    "name": "Födémtámasz (Azonosító: #2882)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683175g81or",
+    "name": "Vízcső (KPE) (Azonosító: #1653)",
+    "category": "Alapanyag",
+    "quantity": 390,
+    "unit": "m2",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175qytfn",
+    "name": "Homlokzati állvány keret (Azonosító: #5323)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683175ewmuu",
+    "name": "Zsaluolaj (Azonosító: #9872)",
+    "category": "Állvány / Zsalu",
+    "quantity": 5,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175lgtfx",
+    "name": "Zsaluolaj (Azonosító: #9097)",
+    "category": "Állvány / Zsalu",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683175hvnl5",
+    "name": "Gipszkarton (Azonosító: #4478)",
+    "category": "Alapanyag",
+    "quantity": 234,
+    "unit": "m3",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "17750706831759t6mk",
+    "name": "Korlátelem (Azonosító: #9667)",
+    "category": "Állvány / Zsalu",
+    "quantity": 2,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175777uw",
+    "name": "Kompresszor (Azonosító: #9762)",
+    "category": "Gép",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831755h1zk",
+    "name": "Állványpadló (Azonosító: #8893)",
+    "category": "Állvány / Zsalu",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683175rqhey",
+    "name": "Kereszttartó (Azonosító: #1893)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "177507068317593jce",
+    "name": "Gipszkarton (Azonosító: #4125)",
+    "category": "Alapanyag",
+    "quantity": 276,
+    "unit": "zsák",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831755rs8a",
+    "name": "Asztali körfűrész (Azonosító: #7825)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683175yx6x1",
+    "name": "Födémtámasz (Azonosító: #1705)",
+    "category": "Állvány / Zsalu",
+    "quantity": 7,
+    "unit": "db",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175nt2nn",
+    "name": "Szigetelő lemez (Azonosító: #6366)",
+    "category": "Alapanyag",
+    "quantity": 338,
+    "unit": "m2",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "17750706831759mw2q",
+    "name": "Áramfejlesztő (Azonosító: #4042)",
+    "category": "Gép",
+    "quantity": 4,
+    "unit": "db",
+    "location": "🏗️ Városi Uszoda Karbantartás"
+  },
+  {
+    "id": "1775070683175egbud",
+    "name": "Zsalutábla (Doka) (Azonosító: #7652)",
+    "category": "Állvány / Zsalu",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175945p3",
+    "name": "Csemperagasztó (Azonosító: #8533)",
+    "category": "Alapanyag",
+    "quantity": 264,
+    "unit": "m2",
+    "location": "👤 Tökéletes Csempe Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175mzg63",
+    "name": "Csemperagasztó (Azonosító: #6776)",
+    "category": "Alapanyag",
+    "quantity": 498,
+    "unit": "fm",
+    "location": "👤 Tető-Mester Kft. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175sduvp",
+    "name": "Fiat Ducato (Azonosító: #3348)",
+    "category": "Jármű",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "17750706831752ueb6",
+    "name": "Faanyag (Gerenda) (Azonosító: #7004)",
+    "category": "Alapanyag",
+    "quantity": 71,
+    "unit": "m2",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831750829y",
+    "name": "Áramfejlesztő (Azonosító: #6841)",
+    "category": "Gép",
+    "quantity": 6,
+    "unit": "db",
+    "location": "🏗️ Általános Iskola tetőcsere"
+  },
+  {
+    "id": "1775070683175pn1sy",
+    "name": "Kalapács (Azonosító: #1645)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683175h6gkj",
+    "name": "Hőlégfúvó (Azonosító: #3141)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683175fpl1f",
+    "name": "Sarokcsiszoló (Azonosító: #1507)",
+    "category": "Szerszám",
+    "quantity": 5,
+    "unit": "db",
+    "location": "🏗️ Önkormányzati parkoló"
+  },
+  {
+    "id": "1775070683175y0qzh",
+    "name": "Gipszkarton (Azonosító: #5410)",
+    "category": "Alapanyag",
+    "quantity": 495,
+    "unit": "fm",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683175oj3z6",
+    "name": "Áramfejlesztő (Azonosító: #7112)",
+    "category": "Gép",
+    "quantity": 1,
+    "unit": "db",
+    "location": "🏗️ Kossuth utcai Társasház"
+  },
+  {
+    "id": "1775070683175clsfc",
+    "name": "Talicska (Azonosító: #2219)",
+    "category": "Szerszám",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "1775070683175q39ce",
+    "name": "Sarokcsiszoló (Azonosító: #3727)",
+    "category": "Szerszám",
+    "quantity": 3,
+    "unit": "db",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "17750706831750kuuz",
+    "name": "Daruskocsi (Azonosító: #9898)",
+    "category": "Jármű",
+    "quantity": 8,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683175pml1d",
+    "name": "Sarokcsiszoló (Azonosító: #7829)",
+    "category": "Szerszám",
+    "quantity": 3,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175nhhl5",
+    "name": "Faanyag (Gerenda) (Azonosító: #6372)",
+    "category": "Alapanyag",
+    "quantity": 88,
+    "unit": "db",
+    "location": "👤 Nagy Darus Szolgáltató (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175oabnw",
+    "name": "Üveggyapot (Azonosító: #5713)",
+    "category": "Alapanyag",
+    "quantity": 332,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "1775070683175slxhh",
+    "name": "Födémtámasz (Azonosító: #9856)",
+    "category": "Állvány / Zsalu",
+    "quantity": 1,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "17750706831750a00o",
+    "name": "Gipszkarton (Azonosító: #5456)",
+    "category": "Alapanyag",
+    "quantity": 222,
+    "unit": "db",
+    "location": "🏗️ Kórházi Szárny Felújítása"
+  },
+  {
+    "id": "17750706831758kla8",
+    "name": "Lézeres szintező (Azonosító: #5305)",
+    "category": "Szerszám",
+    "quantity": 7,
+    "unit": "db",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683175ru8tb",
+    "name": "Cement (42.5N) (Azonosító: #4484)",
+    "category": "Alapanyag",
+    "quantity": 393,
+    "unit": "fm",
+    "location": "🏗️ Új raktárbázis építése"
+  },
+  {
+    "id": "17750706831756f2ku",
+    "name": "Térkő (Azonosító: #5231)",
+    "category": "Alapanyag",
+    "quantity": 147,
+    "unit": "m2",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683175jv0e5",
+    "name": "Faanyag (Gerenda) (Azonosító: #7696)",
+    "category": "Alapanyag",
+    "quantity": 287,
+    "unit": "zsák",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683175zg7at",
+    "name": "Porotherm 30 Tégla (Azonosító: #6705)",
+    "category": "Alapanyag",
+    "quantity": 238,
+    "unit": "m3",
+    "location": "🏗️ Ipari Csarnok felújítás"
+  },
+  {
+    "id": "1775070683175jz4b1",
+    "name": "Kavics (Azonosító: #6551)",
+    "category": "Alapanyag",
+    "quantity": 125,
+    "unit": "db",
+    "location": "👤 Mélyásó Profik Bt. (Alvállalkozó)"
+  },
+  {
+    "id": "1775070683175xr6pn",
+    "name": "Gipszkarton (Azonosító: #1069)",
+    "category": "Alapanyag",
+    "quantity": 270,
+    "unit": "m3",
+    "location": "🏗️ Bevásárlóközpont Bővítés"
+  },
+  {
+    "id": "1775070683175ec5kv",
+    "name": "Cement (42.5N) (Azonosító: #6794)",
+    "category": "Alapanyag",
+    "quantity": 317,
+    "unit": "fm",
+    "location": "🏢 Főraktár (Telephely)"
+  },
+  {
+    "id": "1775070683175oo46o",
+    "name": "Homok (Azonosító: #8075)",
+    "category": "Alapanyag",
+    "quantity": 150,
+    "unit": "m3",
+    "location": "🏗️ Új raktárbázis építése"
+  }
+]

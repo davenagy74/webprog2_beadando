@@ -1,0 +1,229 @@
+extends layout
+
+block content
+  .d-flex.justify-content-between.align-items-center.mb-4
+    h3.fw-bold 📦 Raktár, Géppark és Erőforrások
+
+  .row
+    //- BAL OLDAL: Raktárkészlet és Gépek
+    .col-xl-8.mb-4
+      .card.glass-card-static.p-4.rounded-4.h-100
+        .d-flex.justify-content-between.align-items-center.mb-3
+          h5.fw-bold.m-0 Anyagok és Gépek listája
+          button.btn.btn-outline-success.btn-sm(type="button" data-bs-toggle="collapse" data-bs-target="#addInventoryForm") + Új Tétel
+          
+        //- KERESŐ ÉS SZŰRŐ SÁV
+        .row.mb-4
+          .col-md-8
+            .input-group
+              span.input-group-text.bg-dark.text-light.border-secondary 🔍
+              input#searchInput.form-control.bg-transparent.text-light.border-secondary(type="text" placeholder="Keresés név vagy helyszín alapján...")
+          .col-md-4
+            select#categoryFilter.form-select.bg-transparent.text-light.border-secondary
+              option(value="") Összes kategória
+              option(value="Alapanyag") Alapanyagok
+              option(value="Gép") Gépek
+              option(value="Szerszám") Szerszámok
+              option(value="Jármű") Járművek
+              option(value="Állvány / Zsalu") Állvány / Zsalu
+
+        //- Lenyíló űrlap új tételhez
+        #addInventoryForm.collapse.mb-4
+          .card.bg-dark.border-secondary.p-3
+            form.row.g-3(action="/warehouse/inventory/add" method="POST")
+              .col-md-4
+                label.form-label Tétel neve
+                input.form-control.bg-transparent.text-light.border-secondary(type="text" name="name" required)
+              .col-md-3
+                label.form-label Kategória
+                select.form-select.bg-transparent.text-light.border-secondary(name="category")
+                  option(value="Alapanyag") Építőanyag
+                  option(value="Gép") Gép / Jármű
+                  option(value="Szerszám") Szerszám
+                  option(value="Jármű") Jármű
+                  option(value="Állvány / Zsalu") Állvány / Zsalu
+              .col-md-2
+                label.form-label Mennyiség
+                input.form-control.bg-transparent.text-light.border-secondary(type="number" name="quantity" required)
+              .col-md-3
+                label.form-label Egység
+                input.form-control.bg-transparent.text-light.border-secondary(type="text" name="unit" required placeholder="db, m3...")
+              .col-md-9
+                label.form-label Jelenlegi Helyszín / Felelős
+                select.form-select.bg-transparent.text-light.border-secondary(name="location" required)
+                  option(value="🏢 Főraktár (Telephely)") 🏢 Főraktár (Telephely)
+                  optgroup(label="Projektek / Építkezések")
+                    if projects
+                      each p in projects
+                        option(value=("🏗️ " + p.name)) 🏗️ #{p.name}
+                  optgroup(label="Alvállalkozók (Náluk van)")
+                    if subcontractors
+                      each sub in subcontractors
+                        option(value=("👤 " + sub.name + " (Alvállalkozó)")) 👤 #{sub.name}
+              .col-md-3.d-flex.align-items-end
+                button.btn.btn-success.w-100(type="submit") Mentés
+                
+        //- Raktár Táblázat
+        .table-responsive
+          table#inventoryTable.table.table-glass.mb-0
+            thead
+              tr
+                th Kategória
+                th Tétel Neve
+                th Mennyiség
+                th Helyszín / Felelős
+                th.text-end Művelet
+            tbody
+              if inventory && inventory.length > 0
+                - const sortedInv = inventory.sort((a,b) => a.name.localeCompare(b.name))
+                each item in sortedInv
+                  tr(data-category=item.category)
+                    td
+                      if item.category === 'Alapanyag'
+                        span.badge.bg-secondary 🧱 Anyag
+                      else if item.category === 'Gép'
+                        span.badge.bg-warning.text-dark 🚜 Gép
+                      else if item.category === 'Jármű'
+                        span.badge.bg-primary 🚚 Jármű
+                      else if item.category === 'Állvány / Zsalu'
+                        span.badge.bg-danger 🪜 Állvány
+                      else
+                        span.badge.bg-info.text-dark 🔧 Szerszám
+                    td.fw-bold.text-light= item.name
+                    td #{item.quantity} #{item.unit}
+                    td.text-info= item.location
+                    td.text-end
+                      form(action=("/warehouse/inventory/delete/" + item.id) method="POST" style="display:inline;")
+                        button.btn.btn-sm.btn-outline-danger.py-0(type="submit" title="Törlés") ✕
+              else
+                tr#emptyRow: td.text-center.text-secondary(colspan="5") Üres a raktár!
+
+        //- ÚJ: LAPOZÓ SÁV ÉS BEÁLLÍTÁSOK
+        .d-flex.justify-content-between.align-items-center.mt-3.pt-3.border-top.border-secondary
+          div.d-flex.align-items-center
+            label.text-secondary.me-2.mb-0 Sorok:
+            select#pageSize.form-select.form-select-sm.bg-transparent.text-light.border-secondary(style="width: 80px;")
+              option(value="10" selected) 10
+              option(value="25") 25
+              option(value="50") 50
+              option(value="all") Mind
+          div.btn-group
+            button#prevPage.btn.btn-sm.btn-outline-secondary ◀
+            span#pageIndicator.btn.btn-sm.btn-dark.disabled.text-light 1 / 1
+            button#nextPage.btn.btn-sm.btn-outline-secondary ▶
+
+    //- JOBB OLDAL: Alvállalkozók
+    .col-xl-4.mb-4
+      .card.glass-card-static.p-4.rounded-4.h-100
+        h5.fw-bold.mb-4 Alvállalkozói Névjegyzék
+        form.mb-4(action="/warehouse/subcontractor/add" method="POST")
+          .input-group.input-group-sm.mb-2
+            span.input-group-text.bg-dark.text-light.border-secondary 👤
+            input.form-control.bg-transparent.text-light.border-secondary(type="text" name="name" required placeholder="Cégnév / Név")
+          .input-group.input-group-sm.mb-2
+            span.input-group-text.bg-dark.text-light.border-secondary 🛠️
+            select.form-select.bg-transparent.text-light.border-secondary(name="specialty" required)
+              option(value="" disabled selected) Szakma...
+              option(value="Ács / Tetőfedő") Ács / Tetőfedő
+              option(value="Földmunkás") Földmunkás
+              option(value="Kőműves") Kőműves
+              option(value="Darus") Darus
+              option(value="Szigetelő") Szigetelő
+              option(value="Burkoló") Burkoló
+              option(value="Gépész") Gépész
+              option(value="Villanyszerelő") Villanyszerelő
+          .input-group.input-group-sm.mb-2
+            span.input-group-text.bg-dark.text-light.border-secondary 📞
+            input.form-control.bg-transparent.text-light.border-secondary(type="text" name="contact" required placeholder="Telefonszám / Email")
+          button.btn.btn-sm.btn-outline-info.w-100(type="submit") Alvállalkozó Rögzítése
+
+        if subcontractors && subcontractors.length > 0
+          .list-group.list-group-flush.bg-transparent
+            each sub in subcontractors
+              .list-group-item.bg-transparent.text-light.border-secondary.px-0
+                .d-flex.justify-content-between.align-items-start
+                  div
+                    strong.d-block= sub.name
+                    span.badge.bg-info.text-dark.me-2= sub.specialty
+                    small.text-secondary= sub.contact
+                  form(action=("/warehouse/subcontractor/delete/" + sub.id) method="POST")
+                    button.btn.btn-sm.btn-link.text-danger.p-0(type="submit") ✕
+
+  //- ÚJ, FELOKOSÍTOTT JAVASCRIPT MOTOR (Szűrés + Lapozás egyben)
+  script.
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('searchInput');
+      const categoryFilter = document.getElementById('categoryFilter');
+      const pageSizeSelect = document.getElementById('pageSize');
+      const prevPageBtn = document.getElementById('prevPage');
+      const nextPageBtn = document.getElementById('nextPage');
+      const pageIndicator = document.getElementById('pageIndicator');
+      
+      const allRows = Array.from(document.querySelectorAll('#inventoryTable tbody tr'));
+      // Kiszűrjük az "Üres a raktár" sort a logikából
+      const dataRows = allRows.filter(row => row.id !== 'emptyRow');
+      const emptyRow = document.getElementById('emptyRow');
+
+      let currentPage = 1;
+      let filteredRows = [...dataRows];
+
+      function updateTable() {
+        const searchTerm = searchInput.value.toLowerCase();
+        const selectedCategory = categoryFilter.value;
+
+        // 1. Leszűrjük a sorokat (keresés + kategória alapján)
+        filteredRows = dataRows.filter(row => {
+          const rowText = row.innerText.toLowerCase();
+          const rowCategory = row.getAttribute('data-category');
+          const matchesSearch = rowText.includes(searchTerm);
+          const matchesCategory = selectedCategory === "" || rowCategory === selectedCategory;
+          return matchesSearch && matchesCategory;
+        });
+
+        // 2. Kiszámoljuk a lapozást
+        const pageSizeVal = pageSizeSelect.value;
+        let pageSize = pageSizeVal === 'all' ? filteredRows.length : parseInt(pageSizeVal, 10);
+        if (pageSize === 0) pageSize = 1; // Biztonsági okokból
+
+        const totalPages = Math.max(1, Math.ceil(filteredRows.length / pageSize));
+        if (currentPage > totalPages) currentPage = totalPages; // Ha túl messze lapoztunk
+
+        const startIndex = (currentPage - 1) * pageSize;
+        const endIndex = startIndex + pageSize;
+
+        // 3. Megjelenítjük a megfelelő sorokat
+        dataRows.forEach(row => row.style.display = 'none'); // Mindent elrejtünk először
+        
+        if (filteredRows.length === 0) {
+          if (emptyRow) emptyRow.style.display = ''; // Nincs találat
+        } else {
+          if (emptyRow) emptyRow.style.display = 'none';
+          filteredRows.slice(startIndex, endIndex).forEach(row => {
+            row.style.display = ''; // Csak az aktuális oldal sorait mutatjuk
+          });
+        }
+
+        // 4. Lapozó gombok frissítése
+        pageIndicator.innerText = `${currentPage} / ${totalPages}`;
+        prevPageBtn.disabled = currentPage === 1;
+        nextPageBtn.disabled = currentPage === totalPages;
+      }
+
+      // Események bekötése
+      searchInput.addEventListener('input', () => { currentPage = 1; updateTable(); });
+      categoryFilter.addEventListener('change', () => { currentPage = 1; updateTable(); });
+      pageSizeSelect.addEventListener('change', () => { currentPage = 1; updateTable(); });
+
+      prevPageBtn.addEventListener('click', () => {
+        if (currentPage > 1) { currentPage--; updateTable(); }
+      });
+      nextPageBtn.addEventListener('click', () => {
+        const pageSizeVal = pageSizeSelect.value;
+        const pageSize = pageSizeVal === 'all' ? filteredRows.length : parseInt(pageSizeVal, 10);
+        const totalPages = Math.max(1, Math.ceil(filteredRows.length / pageSize));
+        if (currentPage < totalPages) { currentPage++; updateTable(); }
+      });
+
+      // Kezdeti renderelés
+      updateTable();
+    });

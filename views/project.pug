@@ -1,0 +1,67 @@
+extends layout
+
+block content
+  //- Fejléc a projekt alapadataival
+  .d-flex.justify-content-between.align-items-center.mb-4
+    div
+      h2.fw-bold= project.name
+      p.text-secondary.mb-0 📍 #{project.location} | 💰 #{project.budget.toLocaleString('hu-HU')} Ft | 📅 Határidő: #{project.deadline}
+    div
+      a.btn.btn-outline-light(href="/projects") ← Vissza a listához
+
+  .row
+    //- BAL OSZLOP: Feladatok és Felelősök
+    .col-md-7
+      .card.bg-transparent.mb-4(style="border: 1px solid #333;")
+        .card-header.border-bottom.border-secondary.bg-dark
+          h5.mb-0.py-2 📋 Feladatok és Felelősök
+        .card-body
+          //- Feladat hozzáadása űrlap
+          form.mb-4(action=`/project/${project.id}/task` method="POST")
+            .input-group
+              input.form-control.bg-dark.text-light.border-secondary(type="text" name="taskName" placeholder="Új feladat neve..." required)
+              select.form-select.bg-dark.text-light.border-secondary(name="assignee" required style="max-width: 200px;")
+                option(value="" disabled selected) Felelős...
+                //- Végigmegyünk a szervertől kapott összes felhasználón
+                each u in allUsers
+                  option(value=u.name)= u.name
+              button.btn.btn-monday(type="submit") Hozzáadás
+              
+              //- Itt listázzuk a feladatokat
+              if project.tasks && project.tasks.length > 0
+                ul.list-group.list-group-flush.bg-transparent
+                  each task in project.tasks
+                    li.list-group-item.bg-transparent.text-light.border-secondary.d-flex.justify-content-between.align-items-center
+                      span
+                        strong #{task.name} 
+                        span.text-secondary.ms-2 (Felelős: #{task.assignee})
+                      
+                      //- ÚJ: Törlés gomb minden feladat mellé
+                      form(action=`/project/${project.id}/task/${task.id}/delete` method="POST" style="display:inline;")
+                        button.btn.btn-sm.btn-outline-danger.py-0(type="submit" title="Feladat törlése") 🗑️
+              else
+                p.text-secondary.fst-italic Még nincsenek feladatok rögzítve.
+
+    //- JOBB OSZLOP: Üzenőfal / Kommentek
+    .col-md-5
+      .card.bg-transparent(style="border: 1px solid #333;")
+        .card-header.border-bottom.border-secondary.bg-dark
+          h5.mb-0.py-2 💬 Projekt Üzenőfal
+        .card-body
+          //- Kommentek listázása (egy kis görgethető dobozban)
+          .mb-3(style="max-height: 300px; overflow-y: auto;")
+            if project.comments && project.comments.length > 0
+              each comment in project.comments
+                .bg-dark.p-3.rounded-3.mb-2.border.border-secondary
+                  .d-flex.justify-content-between.mb-1
+                    strong.text-info= comment.author
+                    small.text-secondary= comment.date
+                  p.mb-0= comment.text
+            else
+              p.text-secondary.text-center Még nincs hozzászólás.
+              
+          //- Komment írása űrlap
+          form(action=`/project/${project.id}/comment` method="POST")
+            .input-group
+              input.form-control.bg-dark.text-light.border-secondary(type="text" name="commentText" placeholder="Írj egy hozzászólást..." required)
+              button.btn.btn-outline-info(type="submit") Küldés

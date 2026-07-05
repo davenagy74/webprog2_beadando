@@ -1,0 +1,68 @@
+extends layout
+
+block content
+  .d-flex.justify-content-between.align-items-center.mb-4
+    h3.fw-bold 👋 Üdvözlünk, #{user.name}!
+    p.text-secondary.m-0 Íme az aktuális teendőid áttekintése.
+
+  .row
+    //- Következő Események
+    .col-lg-4.mb-4
+      .card.glass-card-static.p-4.rounded-4.h-100.border-top.border-success.border-3
+        h5.fw-bold.mb-3 📅 Következő Események
+        if myUpcomingEvents && myUpcomingEvents.length > 0
+          .list-group.list-group-flush.bg-transparent
+            each ev in myUpcomingEvents
+              //- BIZTONSÁGOS JAVÍTÁS
+              a.list-group-item.bg-transparent.text-light.border-secondary.px-0(href=("/event/" + ev.id))
+                strong.d-block= ev.title
+                small.text-secondary #{ev.date}
+        else
+          p.text-secondary.fst-italic Nincsenek jövőbeli eseményeid.
+
+    //- Kiemelt Események
+    .col-lg-4.mb-4
+      .card.glass-card-static.p-4.rounded-4.h-100.border-top.border-warning.border-3
+        h5.fw-bold.mb-3 ⭐ Kiemelt / Fontos
+        if highlightedEvents && highlightedEvents.length > 0
+          .list-group.list-group-flush.bg-transparent
+            each ev in highlightedEvents
+              //- BIZTONSÁGOS JAVÍTÁS
+              a.list-group-item.bg-transparent.text-light.border-secondary.px-0(href=("/event/" + ev.id))
+                - let textColor = (ev.color === 'bg-danger') ? 'text-danger' : 'text-warning'
+                strong.d-block(class=textColor)= ev.title
+                small.text-secondary #{ev.date}
+        else
+          p.text-secondary.fst-italic Nincs kiemelt eseményed.
+
+    //- Lejárt Határidők
+    .col-lg-4.mb-4
+      .card.glass-card-static.p-4.rounded-4.h-100.border-top.border-danger.border-3
+        h5.fw-bold.mb-3 ⚠️ Lejárt Határidők
+        
+        //- Projektek
+        if overdueProjects && overdueProjects.length > 0
+          h6.text-danger.mt-2 Projektek:
+          ul.list-group.list-group-flush.bg-transparent.mb-3
+            each p in overdueProjects
+              li.list-group-item.bg-transparent.text-light.border-secondary.px-0
+                //- BIZTONSÁGOS JAVÍTÁS
+                a.text-light.text-decoration-none(href=("/project/" + p.id)) 🏗️ #{p.name} (Lejárt: #{p.deadline})
+        
+        //- Események
+        if overdueEvents && overdueEvents.length > 0
+          h6.text-danger.mt-2 Események:
+          ul.list-group.list-group-flush.bg-transparent
+            each ev in overdueEvents
+              li.list-group-item.bg-transparent.text-light.border-secondary.px-0
+                //- BIZTONSÁGOS JAVÍTÁS
+                a.text-light.text-decoration-none(href=("/event/" + ev.id)) 📌 #{ev.title} (Volt: #{ev.date})
+                
+        //- Biztonságos ellenőrzés
+        - let noProjs = (!overdueProjects || overdueProjects.length === 0)
+        - let noEvs = (!overdueEvents || overdueEvents.length === 0)
+        
+        if noProjs && noEvs
+          .alert.bg-success.text-light.bg-opacity-25.border-0.mt-3
+            i.bi.bi-check-circle-fill.me-2
+            | Minden időben kész van!

@@ -1,0 +1,43 @@
+extends layout
+
+block content
+  .card.glass-card-static.p-4.rounded-4.fixed-calendar-card
+    .d-flex.justify-content-between.align-items-center.mb-4
+      h3.fw-bold 📅 #{year}. #{monthStr}. havi naptár
+      .btn-group
+        a.btn.btn-outline-light.btn-sm(href=`/calendar?year=${year}&month=${monthHuman - 1}`) ◀ Előző
+        a.btn.btn-outline-light.btn-sm(href="/calendar") Ma
+        a.btn.btn-outline-light.btn-sm(href=`/calendar?year=${year}&month=${monthHuman + 1}`) Következő ▶
+    
+    .row.mb-2.text-center.fw-bold.text-secondary
+      .col Hét
+      .col Kedd
+      .col Sze
+      .col Csü
+      .col Pén
+      .col Szo
+      .col Vas
+      
+    .calendar-grid(style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px;")
+      - let currentDay = 1;
+      - for (let i = 0; i < 42; i++)
+        if i < startBlankDays || currentDay > daysInMonth
+          .p-2.rounded-3(style="background: rgba(255,255,255,0.02); min-height: 120px;")
+        else
+          - const dayStr = currentDay.toString().padStart(2, '0')
+          - const currentDate = `${year}-${monthStr}-${dayStr}`
+          
+          .p-2.rounded-3(style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); min-height: 120px; position: relative;")
+            span.fw-bold.text-secondary(style="font-size: 0.9rem;")= currentDay
+            
+            //- Projektek a napon
+            each proj in projects
+              if proj.deadline === currentDate
+                a.badge.bg-danger.w-100.mt-1.text-wrap.text-decoration-none.d-block(href=`/project/${proj.id}`) 🏗️ #{proj.name}
+            
+            //- Események a napon
+            if events
+              each ev in events
+                if ev.date === currentDate
+                  a.badge.w-100.mt-1.text-wrap.text-decoration-none.d-block(class=ev.color href=`/event/${ev.id}`) #{ev.title}
+          - currentDay++

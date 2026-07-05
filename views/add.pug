@@ -1,0 +1,39 @@
+extends layout
+
+block content
+  .row.justify-content-center
+    .col-md-8
+      .card.bg-transparent.border-0.mt-4
+        .card-header.border-bottom.border-secondary.pb-3.mb-3
+          h3.fw-bold Új Építőipari Projekt Felvitele
+        
+        .card-body.p-0
+          //- Az űrlap a /add POST végpontra küldi az adatokat
+          form(action="/add" method="POST")
+            .row.mb-4
+              .col-md-6
+                label.form-label.text-secondary Projekt Neve
+                input.form-control.bg-dark.text-light.border-secondary(type="text" name="name" required placeholder="pl. Irodaház Építés")
+              .col-md-6
+                label.form-label.text-secondary Helyszín
+                input.form-control.bg-dark.text-light.border-secondary(type="text" name="location" required placeholder="pl. Budapest, Váci út")
+            
+            .row.mb-4
+              .col-md-6
+                label.form-label.text-secondary Költségvetés (HUF)
+                input.form-control.bg-dark.text-light.border-secondary(type="number" name="budget" required placeholder="pl. 50000000")
+              .col-md-6
+                label.form-label.text-secondary Határidő
+                input.form-control.bg-dark.text-light.border-secondary(type="date" name="deadline" required)
+                
+            .mb-5
+              label.form-label.text-secondary Induló Státusz
+              select.form-select.bg-dark.text-light.border-secondary(name="status" required)
+                option(value="Tervezés" selected) Tervezés
+                option(value="Folyamatban") Folyamatban
+                option(value="Késésben") Késésben
+                option(value="Kész") Kész
+                
+            .d-flex.justify-content-between.align-items-center
+              a.btn.btn-outline-secondary(href="/") Mégsem, Vissza
+              button.btn.btn-monday.px-4.py-2(type="submit") 💾 Projekt Mentése
