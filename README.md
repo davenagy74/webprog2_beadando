@@ -31,4 +31,4 @@ Open http://localhost:3000 in that isolated environment. The development command
 ## Limitations
 Academic prototype, not production-ready. JSON storage is not a transactional database; authorization, session configuration, default credentials and data handling need further review. Do not deploy publicly or reuse real accounts or contact information. Existing tracked data files and dependencies require a separate cleanup review.
 
-[Portfolio case study](https://statikepkft.davenagy74.workers.dev/szoftverfejlesztes/epitoipari-projektmenedzsment/)
+[Portfolio case study](https://statikep.hu/szoftverfejlesztes/epitoipari-projektmenedzsment/)
